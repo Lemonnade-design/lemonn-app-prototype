@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-11-30T14:30:25.984Z",
+ "fetchedAt": "2026-11-30T15:06:49.826Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -4217,8 +4217,8 @@
      "close": 381.8
     }
    ],
-   "sector": "Consumer Cyclical",
-   "industry": "Internet Retail"
+   "sector": null,
+   "industry": null
   },
   "GRASIM": {
    "price": 3239,
