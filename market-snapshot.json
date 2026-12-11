@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-11T20:09:07.717Z",
+ "fetchedAt": "2026-12-11T20:39:34.494Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -13881,8 +13881,8 @@
      "close": 12215
     }
    ],
-   "sector": "Basic Materials",
-   "industry": "Building Materials"
+   "sector": null,
+   "industry": null
   },
   "WIPRO": {
    "price": 197.74,
