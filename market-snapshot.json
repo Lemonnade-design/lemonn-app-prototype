@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-11T20:39:34.494Z",
+ "fetchedAt": "2026-12-12T03:00:57.229Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -10297,8 +10297,8 @@
      "close": 221.4
     }
    ],
-   "sector": "Energy",
-   "industry": "Oil & Gas Integrated"
+   "sector": null,
+   "industry": null
   },
   "POWERGRID": {
    "price": 265.45,
@@ -13881,8 +13881,8 @@
      "close": 12215
     }
    ],
-   "sector": null,
-   "industry": null
+   "sector": "Basic Materials",
+   "industry": "Building Materials"
   },
   "WIPRO": {
    "price": 197.74,
