@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-17T10:36:13.633Z",
+ "fetchedAt": "2026-12-17T10:52:27.715Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -3753,8 +3753,8 @@
      "close": 3519.9
     }
    ],
-   "sector": null,
-   "industry": null
+   "sector": "Consumer Defensive",
+   "industry": "Discount Stores"
   },
   "EICHERMOT": {
    "price": 8356,
@@ -11673,8 +11673,8 @@
      "close": 871.6
     }
    ],
-   "sector": null,
-   "industry": null
+   "sector": "Financial Services",
+   "industry": "Credit Services"
   },
   "SOLARINDS": {
    "price": 19900,
@@ -14859,10 +14859,10 @@
   },
   "sensex": {
    "symbol": "^BSESN",
-   "price": 83527.41,
+   "price": 83586.55,
    "prevClose": 83537.32,
-   "change": -9.91,
-   "changePct": -0.01,
+   "change": 49.23,
+   "changePct": 0.06,
    "dayHigh": 83669.79,
    "dayLow": 82946.72,
    "high52": 85883.5,
