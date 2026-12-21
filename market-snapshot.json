@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-21T11:14:20.452Z",
+ "fetchedAt": "2026-12-21T11:39:43.909Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -3753,8 +3753,8 @@
      "close": 3539.9
     }
    ],
-   "sector": null,
-   "industry": null
+   "sector": "Consumer Defensive",
+   "industry": "Discount Stores"
   },
   "EICHERMOT": {
    "price": 8363,
