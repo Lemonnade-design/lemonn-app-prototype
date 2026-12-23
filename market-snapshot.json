@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-23T10:56:58.060Z",
+ "fetchedAt": "2026-12-23T11:19:10.632Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -13521,8 +13521,8 @@
      "close": 4845
     }
    ],
-   "sector": null,
-   "industry": null
+   "sector": "Consumer Cyclical",
+   "industry": "Luxury Goods"
   },
   "TORNTPHARM": {
    "price": 5142.5,
