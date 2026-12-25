@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-24T17:00:19.757Z",
+ "fetchedAt": "2026-12-25T17:02:09.519Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -1641,8 +1641,8 @@
      "close": 1393.3
     }
    ],
-   "sector": "Financial Services",
-   "industry": "Banks—Regional"
+   "sector": null,
+   "industry": null
   },
   "BAJAJ-AUTO": {
    "price": 10385,
