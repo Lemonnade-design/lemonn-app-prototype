@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart + search endpoints)",
- "fetchedAt": "2026-12-29T12:13:14.150Z",
+ "fetchedAt": "2026-12-29T17:42:20.402Z",
  "symbols": [
   "ADANIENT",
   "ADANIGREEN",
@@ -6557,8 +6557,8 @@
      "close": 10.54
     }
    ],
-   "sector": null,
-   "industry": null
+   "sector": "Communication Services",
+   "industry": "Telecom Services"
   },
   "INDIGO": {
    "price": 5300,
