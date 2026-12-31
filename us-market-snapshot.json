@@ -1,6 +1,6 @@
 {
  "source": "Yahoo Finance (public chart endpoint)",
- "fetchedAt": "2026-12-31T20:39:12.705Z",
+ "fetchedAt": "2026-12-31T20:51:34.036Z",
  "symbols": [
   "AAL",
   "AAPL",
@@ -236,16 +236,16 @@
    "name": "American Airlines Group Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 11.96,
+   "price": 11.95,
    "open": 12.07,
    "prevClose": 12.37,
-   "change": -0.41,
-   "changePct": -3.31,
+   "change": -0.42,
+   "changePct": -3.4,
    "dayHigh": 12.11,
    "dayLow": 11.79,
    "high52": 18.79,
    "low52": 10.09,
-   "volume": 35334846,
+   "volume": 37192035,
    "closes": [
     12.85,
     12.59,
@@ -269,23 +269,23 @@
     12.25,
     12.17,
     12.37,
-    11.96
+    11.94
    ]
   },
   "AAPL": {
    "name": "Apple Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 337.22,
+   "price": 336.83,
    "open": 339.94,
    "prevClose": 339.98,
-   "change": -2.76,
-   "changePct": -0.81,
+   "change": -3.15,
+   "changePct": -0.93,
    "dayHigh": 340.22,
    "dayLow": 335.1,
    "high52": 360.83,
    "low52": 243.42,
-   "volume": 12767821,
+   "volume": 13372447,
    "closes": [
     354,
     351.19,
@@ -309,23 +309,23 @@
     343.76,
     343.4,
     339.98,
-    337.22
+    336.83
    ]
   },
   "ABBV": {
    "name": "AbbVie Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 290.37,
+   "price": 290.4,
    "open": 292,
    "prevClose": 291.99,
-   "change": -1.62,
-   "changePct": -0.55,
+   "change": -1.59,
+   "changePct": -0.54,
    "dayHigh": 293,
    "dayLow": 290.09,
    "high52": 302.98,
    "low52": 190.75,
-   "volume": 1084144,
+   "volume": 1196593,
    "closes": [
     291.1,
     284.83,
@@ -349,23 +349,23 @@
     293.21,
     295.04,
     291.99,
-    290.36
+    290.4
    ]
   },
   "ABNB": {
    "name": "Airbnb, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 178.22,
+   "price": 178.02,
    "open": 180.46,
    "prevClose": 181.71,
-   "change": -3.49,
-   "changePct": -1.92,
+   "change": -3.69,
+   "changePct": -2.03,
    "dayHigh": 180.78,
-   "dayLow": 176.61,
+   "dayLow": 176.65,
    "high52": 197.87,
    "low52": 115.53,
-   "volume": 1041463,
+   "volume": 1110513,
    "closes": [
     178.11,
     184.54,
@@ -389,23 +389,23 @@
     182.44,
     182.12,
     181.71,
-    178.22
+    178.02
    ]
   },
   "ADBE": {
    "name": "Adobe Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 202.79,
+   "price": 202.14,
    "open": 201.4,
    "prevClose": 201.79,
-   "change": 1,
-   "changePct": 0.5,
-   "dayHigh": 202.84,
+   "change": 0.35,
+   "changePct": 0.17,
+   "dayHigh": 202.88,
    "dayLow": 199.61,
    "high52": 351.12,
    "low52": 190.12,
-   "volume": 2209796,
+   "volume": 2317661,
    "closes": [
     226.43,
     223.14,
@@ -429,23 +429,23 @@
     207.25,
     205.01,
     201.79,
-    202.79
+    202.13
    ]
   },
   "ADI": {
    "name": "Analog Devices, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 349.21,
+   "price": 347.7,
    "open": 354.13,
    "prevClose": 354.56,
-   "change": -5.35,
-   "changePct": -1.51,
+   "change": -6.86,
+   "changePct": -1.93,
    "dayHigh": 355.23,
    "dayLow": 347,
    "high52": 445.91,
    "low52": 270.46,
-   "volume": 807901,
+   "volume": 863032,
    "closes": [
     350.87,
     369.19,
@@ -469,23 +469,23 @@
     362.43,
     358.64,
     354.56,
-    349.21
+    347.7
    ]
   },
   "AEO": {
    "name": "American Eagle Outfitters, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 19.11,
+   "price": 19.05,
    "open": 18.87,
    "prevClose": 18.91,
-   "change": 0.2,
-   "changePct": 1.06,
-   "dayHigh": 19.11,
+   "change": 0.14,
+   "changePct": 0.74,
+   "dayHigh": 19.15,
    "dayLow": 18.6,
    "high52": 28.46,
    "low52": 14.1,
-   "volume": 1181725,
+   "volume": 1446207,
    "closes": [
     21.95,
     22.06,
@@ -509,23 +509,23 @@
     19.38,
     19.48,
     18.91,
-    19.1
+    19.05
    ]
   },
   "AMAT": {
    "name": "Applied Materials, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 285.76,
+   "price": 284.12,
    "open": 289.55,
    "prevClose": 291.13,
-   "change": -5.37,
-   "changePct": -1.84,
+   "change": -7.01,
+   "changePct": -2.41,
    "dayHigh": 292.56,
    "dayLow": 283.44,
    "high52": 739.67,
    "low52": 265.1,
-   "volume": 2749853,
+   "volume": 2943974,
    "closes": [
     331.63,
     345.56,
@@ -549,23 +549,23 @@
     303.99,
     298.04,
     291.13,
-    285.76
+    284.11
    ]
   },
   "AMC": {
    "name": "AMC Entertainment Holdings, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 3.63,
+   "price": 3.64,
    "open": 3.67,
    "prevClose": 3.73,
-   "change": -0.1,
-   "changePct": -2.68,
+   "change": -0.09,
+   "changePct": -2.41,
    "dayHigh": 3.76,
    "dayLow": 3.59,
    "high52": 3.97,
    "low52": 0.93,
-   "volume": 12145920,
+   "volume": 12677190,
    "closes": [
     3.06,
     3.02,
@@ -596,16 +596,16 @@
    "name": "Advanced Micro Devices, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 464.18,
+   "price": 461.6,
    "open": 468.5,
    "prevClose": 473.05,
-   "change": -8.87,
-   "changePct": -1.88,
+   "change": -11.45,
+   "changePct": -2.42,
    "dayHigh": 473.74,
    "dayLow": 459.07,
    "high52": 658.52,
    "low52": 188.22,
-   "volume": 10373606,
+   "volume": 10947072,
    "closes": [
     427.78,
     463.7,
@@ -629,23 +629,23 @@
     484.13,
     476.95,
     473.05,
-    464.18
+    461.6
    ]
   },
   "AMZN": {
    "name": "Amazon.com, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 269.96,
+   "price": 269.27,
    "open": 271.65,
    "prevClose": 271.84,
-   "change": -1.88,
-   "changePct": -0.69,
+   "change": -2.57,
+   "changePct": -0.95,
    "dayHigh": 271.97,
    "dayLow": 267.48,
    "high52": 287.2,
    "low52": 196,
-   "volume": 13404676,
+   "volume": 14042920,
    "closes": [
     258.74,
     262.48,
@@ -669,23 +669,23 @@
     274.04,
     273.99,
     271.84,
-    269.96
+    269.27
    ]
   },
   "ANF": {
    "name": "Abercrombie & Fitch Co.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 186.73,
+   "price": 186.16,
    "open": 183.8,
    "prevClose": 184.36,
-   "change": 2.37,
-   "changePct": 1.29,
+   "change": 1.8,
+   "changePct": 0.98,
    "dayHigh": 186.98,
    "dayLow": 182.21,
    "high52": 197.51,
    "low52": 69.68,
-   "volume": 342222,
+   "volume": 365937,
    "closes": [
     186.12,
     191.37,
@@ -709,23 +709,23 @@
     193.04,
     189.46,
     184.36,
-    186.73
+    186.16
    ]
   },
   "ARM": {
    "name": "Arm Holdings plc",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 170.9,
+   "price": 170.09,
    "open": 173.07,
    "prevClose": 175.4,
-   "change": -4.5,
-   "changePct": -2.57,
+   "change": -5.31,
+   "changePct": -3.03,
    "dayHigh": 174.82,
    "dayLow": 169.76,
    "high52": 452.7,
    "low52": 100.02,
-   "volume": 1904350,
+   "volume": 2033340,
    "closes": [
     171.32,
     179.48,
@@ -749,23 +749,23 @@
     187.12,
     179.79,
     175.4,
-    170.9
+    170.09
    ]
   },
   "ASML": {
    "name": "ASML Holding N.V.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 1352.94,
+   "price": 1348.06,
    "open": 1366.39,
    "prevClose": 1367.67,
-   "change": -14.73,
-   "changePct": -1.08,
+   "change": -19.61,
+   "changePct": -1.43,
    "dayHigh": 1369.43,
    "dayLow": 1343.21,
    "high52": 1999.96,
    "low52": 1133.48,
-   "volume": 425501,
+   "volume": 445975,
    "closes": [
     1316.13,
     1332.5,
@@ -789,23 +789,23 @@
     1402.11,
     1375.28,
     1367.67,
-    1352.94
+    1348.06
    ]
   },
   "ASTS": {
    "name": "AST SpaceMobile, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 24.85,
+   "price": 24.67,
    "open": 25.03,
    "prevClose": 25.19,
-   "change": -0.34,
-   "changePct": -1.35,
+   "change": -0.52,
+   "changePct": -2.06,
    "dayHigh": 25.5,
    "dayLow": 24.06,
    "high52": 133.86,
    "low52": 21.74,
-   "volume": 8879912,
+   "volume": 9218825,
    "closes": [
     28.59,
     29.55,
@@ -829,23 +829,23 @@
     26.5,
     26.47,
     25.19,
-    24.85
+    24.67
    ]
   },
   "AVGO": {
    "name": "Broadcom Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 388.05,
+   "price": 385.91,
    "open": 390.65,
    "prevClose": 393.69,
-   "change": -5.64,
-   "changePct": -1.43,
+   "change": -7.78,
+   "changePct": -1.98,
    "dayHigh": 391.85,
    "dayLow": 385.29,
    "high52": 495,
    "low52": 278,
-   "volume": 7740480,
+   "volume": 8376589,
    "closes": [
     324.3,
     341.86,
@@ -869,23 +869,23 @@
     404.12,
     397.98,
     393.69,
-    388.05
+    385.9
    ]
   },
   "BA": {
    "name": "The Boeing Company",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 158.85,
+   "price": 158.54,
    "open": 159.43,
    "prevClose": 160.59,
-   "change": -1.74,
-   "changePct": -1.08,
+   "change": -2.05,
+   "changePct": -1.28,
    "dayHigh": 160,
    "dayLow": 157.77,
    "high52": 254.35,
    "low52": 147.97,
-   "volume": 4356353,
+   "volume": 4605101,
    "closes": [
     171.02,
     173.57,
@@ -909,23 +909,23 @@
     161.74,
     160.87,
     160.59,
-    158.85
+    158.54
    ]
   },
   "BABA": {
    "name": "Alibaba Group Holding Limited",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 82.12,
+   "price": 82,
    "open": 82.44,
    "prevClose": 81.58,
-   "change": 0.54,
-   "changePct": 0.66,
+   "change": 0.42,
+   "changePct": 0.51,
    "dayHigh": 82.86,
    "dayLow": 81.44,
    "high52": 181.1,
    "low52": 80.96,
-   "volume": 6526449,
+   "volume": 6812731,
    "closes": [
     88.03,
     88.55,
@@ -949,23 +949,23 @@
     83.26,
     81.68,
     81.58,
-    82.11
+    81.99
    ]
   },
   "BAC": {
    "name": "Bank of America Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 46.44,
+   "price": 46.35,
    "open": 46.55,
    "prevClose": 46.7,
-   "change": -0.26,
-   "changePct": -0.56,
+   "change": -0.35,
+   "changePct": -0.75,
    "dayHigh": 46.67,
    "dayLow": 46.17,
    "high52": 65.23,
    "low52": 43.55,
-   "volume": 10504369,
+   "volume": 11160709,
    "closes": [
     48.64,
     48.7,
@@ -989,23 +989,23 @@
     47.23,
     47.19,
     46.7,
-    46.44
+    46.35
    ]
   },
   "BB": {
    "name": "BlackBerry Limited",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 14.36,
+   "price": 14.26,
    "open": 14.27,
    "prevClose": 14.46,
-   "change": -0.1,
-   "changePct": -0.69,
+   "change": -0.2,
+   "changePct": -1.38,
    "dayHigh": 14.88,
    "dayLow": 14.14,
    "high52": 14.88,
    "low52": 3.12,
-   "volume": 32723375,
+   "volume": 33411315,
    "closes": [
     9.55,
     10.04,
@@ -1029,23 +1029,23 @@
     13.04,
     12.95,
     14.46,
-    14.35
+    14.26
    ]
   },
   "BBWI": {
    "name": "Bath & Body Works, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 13.03,
+   "price": 12.95,
    "open": 13.15,
    "prevClose": 13.21,
-   "change": -0.18,
-   "changePct": -1.36,
+   "change": -0.26,
+   "changePct": -1.97,
    "dayHigh": 13.21,
    "dayLow": 12.85,
    "high52": 24.94,
    "low52": 12.85,
-   "volume": 4089286,
+   "volume": 4413073,
    "closes": [
     18.7,
     18.19,
@@ -1069,23 +1069,23 @@
     13.79,
     13.5,
     13.21,
-    13.02
+    12.95
    ]
   },
   "BIDU": {
    "name": "Baidu, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 57.89,
+   "price": 57.76,
    "open": 57.95,
    "prevClose": 58.55,
-   "change": -0.66,
-   "changePct": -1.13,
+   "change": -0.79,
+   "changePct": -1.35,
    "dayHigh": 58.81,
    "dayLow": 57.33,
    "high52": 165.3,
    "low52": 57.33,
-   "volume": 2300880,
+   "volume": 2423371,
    "closes": [
     64.54,
     65.47,
@@ -1109,23 +1109,23 @@
     60.9,
     59.39,
     58.55,
-    57.89
+    57.76
    ]
   },
   "BIRK": {
    "name": "Birkenstock Holding plc",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 25.64,
+   "price": 25.61,
    "open": 25.86,
    "prevClose": 26.08,
-   "change": -0.44,
-   "changePct": -1.69,
+   "change": -0.47,
+   "changePct": -1.8,
    "dayHigh": 26,
    "dayLow": 25.46,
    "high52": 50.73,
    "low52": 23.5,
-   "volume": 1262322,
+   "volume": 1347927,
    "closes": [
     34.48,
     33.99,
@@ -1149,23 +1149,23 @@
     27.61,
     26.5,
     26.08,
-    25.64
+    25.61
    ]
   },
   "BLNK": {
    "name": "Blink Energy Co.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 6,
+   "price": 5.87,
    "open": 6.5,
    "prevClose": 6.56,
-   "change": -0.56,
-   "changePct": -8.54,
+   "change": -0.69,
+   "changePct": -10.52,
    "dayHigh": 6.53,
    "dayLow": 5.79,
    "high52": 31.05,
    "low52": 3.75,
-   "volume": 102137,
+   "volume": 111931,
    "closes": [
     7.11,
     7.35,
@@ -1189,23 +1189,23 @@
     6.09,
     5.96,
     6.56,
-    6
+    5.87
    ]
   },
   "BOOT": {
    "name": "Boot Barn Holdings, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 125.21,
+   "price": 125.35,
    "open": 125.77,
    "prevClose": 126.89,
-   "change": -1.68,
-   "changePct": -1.32,
+   "change": -1.54,
+   "changePct": -1.21,
    "dayHigh": 125.92,
    "dayLow": 121.18,
    "high52": 207.77,
    "low52": 110.53,
-   "volume": 351215,
+   "volume": 389454,
    "closes": [
     141.94,
     140.45,
@@ -1229,23 +1229,23 @@
     133.79,
     129.5,
     126.89,
-    125.21
+    125.35
    ]
   },
   "BOTZ": {
    "name": "Global X Robotics & Artificial Intelligence ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 30.82,
+   "price": 30.77,
    "open": 30.99,
    "prevClose": 30.89,
-   "change": -0.07,
-   "changePct": -0.23,
+   "change": -0.12,
+   "changePct": -0.39,
    "dayHigh": 31.05,
    "dayLow": 30.61,
    "high52": 41.71,
    "low52": 27.21,
-   "volume": 1027986,
+   "volume": 1096111,
    "closes": [
     31.2,
     31.26,
@@ -1269,23 +1269,23 @@
     31.47,
     31.36,
     30.89,
-    30.82
+    30.76
    ]
   },
   "BROS": {
    "name": "Dutch Bros Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 31.62,
+   "price": 31.59,
    "open": 31.75,
    "prevClose": 32.12,
-   "change": -0.5,
-   "changePct": -1.56,
+   "change": -0.53,
+   "changePct": -1.65,
    "dayHigh": 31.8,
    "dayLow": 30.99,
    "high52": 74.02,
    "low52": 30.99,
-   "volume": 3170996,
+   "volume": 3422331,
    "closes": [
     36.94,
     36.63,
@@ -1309,23 +1309,23 @@
     32.99,
     32.57,
     32.12,
-    31.62
+    31.59
    ]
   },
   "BYND": {
    "name": "Beyond Meat, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 5.35,
+   "price": 5.34,
    "open": 5.2,
    "prevClose": 5.29,
-   "change": 0.06,
-   "changePct": 1.13,
+   "change": 0.05,
+   "changePct": 0.95,
    "dayHigh": 5.58,
    "dayLow": 5.11,
    "high52": 42,
    "low52": 3.5,
-   "volume": 1103668,
+   "volume": 1151537,
    "closes": [
     4.65,
     5.49,
@@ -1349,23 +1349,23 @@
     6,
     5.91,
     5.29,
-    5.35
+    5.34
    ]
   },
   "CAKE": {
    "name": "The Cheesecake Factory Incorporated",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 91.88,
+   "price": 91.75,
    "open": 93.69,
    "prevClose": 94.27,
-   "change": -2.39,
-   "changePct": -2.54,
+   "change": -2.52,
+   "changePct": -2.67,
    "dayHigh": 93.69,
    "dayLow": 90.91,
    "high52": 120.78,
    "low52": 50.52,
-   "volume": 501916,
+   "volume": 541334,
    "closes": [
     111.6,
     110.41,
@@ -1389,23 +1389,23 @@
     93.67,
     95.02,
     94.27,
-    91.88
+    91.75
    ]
   },
   "CAR": {
    "name": "Avis Budget Group, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 137.19,
+   "price": 136.89,
    "open": 139.29,
    "prevClose": 140.5,
-   "change": -3.31,
-   "changePct": -2.36,
+   "change": -3.61,
+   "changePct": -2.57,
    "dayHigh": 140.1,
    "dayLow": 134.3,
    "high52": 847.7,
    "low52": 85.96,
-   "volume": 104298,
+   "volume": 116129,
    "closes": [
     141.5,
     142.74,
@@ -1429,23 +1429,23 @@
     145.27,
     140.33,
     140.5,
-    137.19
+    136.88
    ]
   },
   "CAVA": {
    "name": "CAVA Group, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 53.23,
+   "price": 52.96,
    "open": 54.15,
    "prevClose": 54.48,
-   "change": -1.25,
-   "changePct": -2.29,
+   "change": -1.52,
+   "changePct": -2.79,
    "dayHigh": 53.99,
    "dayLow": 50.65,
    "high52": 98.79,
    "low52": 48.82,
-   "volume": 2211906,
+   "volume": 2313435,
    "closes": [
     56.77,
     57.78,
@@ -1469,23 +1469,23 @@
     54.41,
     54.04,
     54.48,
-    53.23
+    52.96
    ]
   },
   "CHPT": {
    "name": "ChargePoint Holdings, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 11.17,
+   "price": 11.21,
    "open": 11.75,
    "prevClose": 11.98,
-   "change": -0.81,
-   "changePct": -6.76,
+   "change": -0.77,
+   "changePct": -6.43,
    "dayHigh": 11.9,
    "dayLow": 11.03,
    "high52": 13.7,
    "low52": 4.44,
-   "volume": 506243,
+   "volume": 548925,
    "closes": [
     9,
     9.57,
@@ -1509,23 +1509,23 @@
     12.22,
     12.52,
     11.98,
-    11.17
+    11.21
    ]
   },
   "CHWY": {
    "name": "Chewy, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 25.61,
+   "price": 25.63,
    "open": 25.5,
    "prevClose": 25.67,
-   "change": -0.06,
-   "changePct": -0.23,
+   "change": -0.04,
+   "changePct": -0.16,
    "dayHigh": 25.74,
    "dayLow": 25.16,
    "high52": 34.85,
    "low52": 17.4,
-   "volume": 3584181,
+   "volume": 3878903,
    "closes": [
     19.94,
     19.42,
@@ -1549,23 +1549,23 @@
     26.18,
     26.01,
     25.67,
-    25.6
+    25.63
    ]
   },
   "CLOV": {
    "name": "Clover Health Investments, Corp.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 3.81,
+   "price": 3.85,
    "open": 3.87,
    "prevClose": 3.93,
-   "change": -0.12,
-   "changePct": -3.05,
+   "change": -0.08,
+   "changePct": -2.04,
    "dayHigh": 3.94,
    "dayLow": 3.78,
    "high52": 5.59,
    "low52": 1.58,
-   "volume": 2106201,
+   "volume": 2350470,
    "closes": [
     3.84,
     3.84,
@@ -1589,7 +1589,7 @@
     3.96,
     3.93,
     3.93,
-    3.81
+    3.85
    ]
   },
   "CMG": {
@@ -1605,7 +1605,7 @@
    "dayLow": 36.37,
    "high52": 41.42,
    "low52": 27.31,
-   "volume": 3691341,
+   "volume": 3995108,
    "closes": [
     37.22,
     38.34,
@@ -1629,23 +1629,23 @@
     36.84,
     37.26,
     37.25,
-    36.63
+    36.64
    ]
   },
   "COIN": {
    "name": "Coinbase Global, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 94.75,
+   "price": 94.28,
    "open": 96.5,
    "prevClose": 93.3,
-   "change": 1.45,
-   "changePct": 1.55,
+   "change": 0.98,
+   "changePct": 1.05,
    "dayHigh": 98.71,
    "dayLow": 93.32,
    "high52": 263.07,
    "low52": 84.7,
-   "volume": 5954144,
+   "volume": 6146278,
    "closes": [
     103.91,
     109.59,
@@ -1669,23 +1669,23 @@
     98.08,
     96.4,
     93.3,
-    94.75
+    94.28
    ]
   },
   "COLM": {
    "name": "Columbia Sportswear Company",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 65.52,
+   "price": 65.49,
    "open": 65.92,
    "prevClose": 66.33,
-   "change": -0.81,
-   "changePct": -1.22,
+   "change": -0.84,
+   "changePct": -1.27,
    "dayHigh": 66.46,
    "dayLow": 65.14,
    "high52": 81.6,
    "low52": 51.72,
-   "volume": 163295,
+   "volume": 177044,
    "closes": [
     78.03,
     77.94,
@@ -1709,23 +1709,23 @@
     67.08,
     67.26,
     66.33,
-    65.52
+    65.49
    ]
   },
   "COP": {
    "name": "ConocoPhillips",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 139.03,
+   "price": 139.06,
    "open": 140.12,
    "prevClose": 138.39,
-   "change": 0.64,
-   "changePct": 0.46,
+   "change": 0.67,
+   "changePct": 0.48,
    "dayHigh": 140.42,
    "dayLow": 138.42,
    "high52": 154.28,
    "low52": 93.13,
-   "volume": 2400676,
+   "volume": 2554518,
    "closes": [
     138.48,
     140,
@@ -1749,23 +1749,23 @@
     137.63,
     139.56,
     138.39,
-    139.03
+    139.06
    ]
   },
   "COST": {
    "name": "Costco Wholesale Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 1050.55,
+   "price": 1051.63,
    "open": 1052.51,
    "prevClose": 1053.83,
-   "change": -3.28,
-   "changePct": -0.31,
+   "change": -2.2,
+   "changePct": -0.21,
    "dayHigh": 1055.42,
    "dayLow": 1043.08,
    "high52": 1123.67,
    "low52": 852.5,
-   "volume": 461436,
+   "volume": 500582,
    "closes": [
     1079.73,
     1077.06,
@@ -1789,23 +1789,23 @@
     1053.08,
     1056.83,
     1053.83,
-    1050.55
+    1051.63
    ]
   },
   "CPRI": {
    "name": "Capri Holdings Limited",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 13.25,
+   "price": 13.19,
    "open": 13.23,
    "prevClose": 13.38,
-   "change": -0.13,
-   "changePct": -0.97,
+   "change": -0.19,
+   "changePct": -1.42,
    "dayHigh": 13.41,
    "dayLow": 13.08,
    "high52": 26.89,
    "low52": 12.4,
-   "volume": 1990058,
+   "volume": 2095279,
    "closes": [
     17.84,
     17.69,
@@ -1829,23 +1829,23 @@
     13.69,
     13.54,
     13.38,
-    13.25
+    13.19
    ]
   },
   "CQQQ": {
    "name": "Invesco China Technology ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 35.7,
+   "price": 35.68,
    "open": 35.86,
    "prevClose": 35.29,
-   "change": 0.41,
-   "changePct": 1.16,
+   "change": 0.39,
+   "changePct": 1.11,
    "dayHigh": 36.01,
    "dayLow": 35.59,
    "high52": 58.92,
    "low52": 33.4,
-   "volume": 764061,
+   "volume": 790372,
    "closes": [
     38.15,
     37.76,
@@ -1869,23 +1869,23 @@
     35.89,
     35.49,
     35.29,
-    35.7
+    35.68
    ]
   },
   "CRM": {
    "name": "Salesforce, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 152.96,
+   "price": 152.5,
    "open": 152.7,
    "prevClose": 152.95,
-   "change": 0.01,
-   "changePct": 0.01,
+   "change": -0.45,
+   "changePct": -0.29,
    "dayHigh": 153.07,
    "dayLow": 150.11,
    "high52": 268.27,
    "low52": 146.32,
-   "volume": 3874349,
+   "volume": 4158422,
    "closes": [
     193.56,
     194.49,
@@ -1909,23 +1909,23 @@
     156.03,
     156.29,
     152.95,
-    152.96
+    152.49
    ]
   },
   "CROX": {
    "name": "Crocs, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 136.45,
+   "price": 135.9,
    "open": 135.9,
    "prevClose": 136.77,
-   "change": -0.32,
-   "changePct": -0.23,
+   "change": -0.87,
+   "changePct": -0.64,
    "dayHigh": 136.59,
    "dayLow": 134.46,
    "high52": 167.99,
    "low52": 75.13,
-   "volume": 329772,
+   "volume": 358276,
    "closes": [
     160.93,
     162.03,
@@ -1949,23 +1949,23 @@
     142.08,
     140.98,
     136.77,
-    136.45
+    135.9
    ]
   },
   "CRWD": {
    "name": "CrowdStrike Holdings, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 270.3,
+   "price": 270.13,
    "open": 274.42,
    "prevClose": 272.1,
-   "change": -1.8,
-   "changePct": -0.66,
+   "change": -1.97,
+   "changePct": -0.72,
    "dayHigh": 278.1,
    "dayLow": 265.3,
    "high52": 286.99,
    "low52": 85.68,
-   "volume": 5905956,
+   "volume": 6069370,
    "closes": [
     235.24,
     232.97,
@@ -1989,23 +1989,23 @@
     259.28,
     263.13,
     272.1,
-    270.3
+    270.13
    ]
   },
   "CSCO": {
    "name": "Cisco Systems, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 134.48,
+   "price": 133.76,
    "open": 137.23,
    "prevClose": 137.38,
-   "change": -2.9,
-   "changePct": -2.11,
+   "change": -3.62,
+   "changePct": -2.64,
    "dayHigh": 137.31,
    "dayLow": 133.5,
    "high52": 140.02,
    "low52": 72.8,
-   "volume": 8605939,
+   "volume": 9409962,
    "closes": [
     98.13,
     101.68,
@@ -2029,23 +2029,23 @@
     132.2,
     134.95,
     137.38,
-    134.48
+    133.76
    ]
   },
   "CVX": {
    "name": "Chevron Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 214.9,
+   "price": 214.98,
    "open": 215.05,
    "prevClose": 213.12,
-   "change": 1.78,
-   "changePct": 0.84,
+   "change": 1.86,
+   "changePct": 0.87,
    "dayHigh": 215.39,
    "dayLow": 213.26,
    "high52": 236.48,
    "low52": 151.25,
-   "volume": 3592877,
+   "volume": 3966810,
    "closes": [
     211.99,
     213.61,
@@ -2069,23 +2069,23 @@
     213.21,
     215.13,
     213.12,
-    214.9
+    214.98
    ]
   },
   "CZR": {
    "name": "Caesars Entertainment, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 29.75,
+   "price": 29.74,
    "open": 29.72,
    "prevClose": 29.73,
-   "change": 0.02,
-   "changePct": 0.07,
+   "change": 0.01,
+   "changePct": 0.03,
    "dayHigh": 29.78,
    "dayLow": 29.67,
    "high52": 30.88,
    "low52": 17.86,
-   "volume": 1002388,
+   "volume": 1043061,
    "closes": [
     29.37,
     29.32,
@@ -2109,23 +2109,23 @@
     29.82,
     29.87,
     29.73,
-    29.75
+    29.74
    ]
   },
   "DAL": {
    "name": "Delta Air Lines, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 81.81,
+   "price": 81.82,
    "open": 82.6,
    "prevClose": 84.47,
-   "change": -2.66,
-   "changePct": -3.15,
+   "change": -2.65,
+   "changePct": -3.14,
    "dayHigh": 82.68,
    "dayLow": 81,
    "high52": 95.68,
    "low52": 55.28,
-   "volume": 4965340,
+   "volume": 5223850,
    "closes": [
     83.83,
     83.23,
@@ -2149,23 +2149,23 @@
     83.58,
     83.14,
     84.47,
-    81.81
+    81.82
    ]
   },
   "DASH": {
    "name": "DoorDash, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 173.5,
+   "price": 173.09,
    "open": 171.54,
    "prevClose": 172.37,
-   "change": 1.13,
-   "changePct": 0.66,
-   "dayHigh": 173.5,
+   "change": 0.72,
+   "changePct": 0.42,
+   "dayHigh": 173.71,
    "dayLow": 169.72,
    "high52": 238.83,
    "low52": 143.3,
-   "volume": 2095525,
+   "volume": 2212520,
    "closes": [
     168.12,
     169.16,
@@ -2189,23 +2189,23 @@
     175.22,
     174.42,
     172.37,
-    173.49
+    173.09
    ]
   },
   "DDOG": {
    "name": "Datadog, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 201.7,
+   "price": 200.25,
    "open": 204.54,
    "prevClose": 202.44,
-   "change": -0.74,
-   "changePct": -0.37,
+   "change": -2.19,
+   "changePct": -1.08,
    "dayHigh": 211.02,
    "dayLow": 193.35,
    "high52": 300.68,
    "low52": 98.01,
-   "volume": 4431707,
+   "volume": 4618663,
    "closes": [
     170.86,
     184.87,
@@ -2229,23 +2229,23 @@
     194.53,
     195.04,
     202.44,
-    201.7
+    200.25
    ]
   },
   "DELL": {
    "name": "Dell Technologies Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 357.47,
+   "price": 354.48,
    "open": 357.83,
    "prevClose": 359.36,
-   "change": -1.89,
-   "changePct": -0.53,
+   "change": -4.88,
+   "changePct": -1.36,
    "dayHigh": 363.9,
    "dayLow": 353.28,
    "high52": 595.51,
    "low52": 110.22,
-   "volume": 2391245,
+   "volume": 2517814,
    "closes": [
     328.4,
     353.01,
@@ -2269,7 +2269,7 @@
     357.63,
     357.18,
     359.36,
-    357.47
+    354.48
    ]
   },
   "DIS": {
@@ -2285,7 +2285,7 @@
    "dayLow": 131.92,
    "high52": 136.64,
    "low52": 92.19,
-   "volume": 3083688,
+   "volume": 3279828,
    "closes": [
     128.59,
     130.98,
@@ -2316,16 +2316,16 @@
    "name": "WisdomTree Japan Hedged Equity Fund",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 58.46,
+   "price": 58.35,
    "open": 58.56,
    "prevClose": 58.55,
-   "change": -0.09,
-   "changePct": -0.15,
+   "change": -0.2,
+   "changePct": -0.34,
    "dayHigh": 58.8,
    "dayLow": 58.06,
    "high52": 61.55,
    "low52": 48.09,
-   "volume": 467643,
+   "volume": 474316,
    "closes": [
     58,
     59.07,
@@ -2349,7 +2349,7 @@
     58.37,
     58.69,
     58.55,
-    58.46
+    58.35
    ]
   },
   "EB": {
@@ -2372,16 +2372,16 @@
    "name": "eBay Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 95.43,
+   "price": 95.27,
    "open": 95.35,
    "prevClose": 95.34,
-   "change": 0.09,
-   "changePct": 0.09,
+   "change": -0.07,
+   "changePct": -0.07,
    "dayHigh": 95.63,
    "dayLow": 94.73,
    "high52": 127.74,
    "low52": 78.03,
-   "volume": 1564788,
+   "volume": 1679892,
    "closes": [
     109.39,
     109,
@@ -2405,23 +2405,23 @@
     97.47,
     98.86,
     95.34,
-    95.43
+    95.27
    ]
   },
   "ELF": {
    "name": "e.l.f. Beauty, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 96.38,
+   "price": 95.77,
    "open": 95.84,
    "prevClose": 96.26,
-   "change": 0.12,
-   "changePct": 0.12,
+   "change": -0.49,
+   "changePct": -0.51,
    "dayHigh": 97.4,
    "dayLow": 94.69,
    "high52": 128.31,
    "low52": 48.82,
-   "volume": 821645,
+   "volume": 868799,
    "closes": [
     115.72,
     119.88,
@@ -2445,7 +2445,7 @@
     96.47,
     99.47,
     96.26,
-    96.38
+    95.77
    ]
   },
   "EPI": {
@@ -2461,7 +2461,7 @@
    "dayLow": 42.3,
    "high52": 46.83,
    "low52": 39.36,
-   "volume": 396006,
+   "volume": 406728,
    "closes": [
     45.64,
     45.37,
@@ -2485,23 +2485,23 @@
     42.97,
     42.73,
     42.28,
-    42.31
+    42.32
    ]
   },
   "ETSY": {
    "name": "Etsy, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 70.69,
+   "price": 70.66,
    "open": 68.48,
    "prevClose": 68.84,
-   "change": 1.85,
-   "changePct": 2.69,
+   "change": 1.82,
+   "changePct": 2.64,
    "dayHigh": 70.81,
    "dayLow": 68.81,
    "high52": 97.85,
    "low52": 44,
-   "volume": 1532877,
+   "volume": 1666394,
    "closes": [
     78.64,
     81.68,
@@ -2525,23 +2525,23 @@
     73.68,
     74.8,
     68.84,
-    70.68
+    70.65
    ]
   },
   "EWG": {
    "name": "iShares MSCI Germany ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 40.28,
+   "price": 40.25,
    "open": 40.65,
    "prevClose": 40.69,
-   "change": -0.41,
-   "changePct": -1.01,
+   "change": -0.44,
+   "changePct": -1.08,
    "dayHigh": 40.66,
    "dayLow": 40.19,
    "high52": 44.85,
    "low52": 37.98,
-   "volume": 1386004,
+   "volume": 1580016,
    "closes": [
     40.22,
     40.42,
@@ -2565,23 +2565,23 @@
     40.92,
     40.76,
     40.69,
-    40.28
+    40.25
    ]
   },
   "EWJ": {
    "name": "iShares MSCI Japan ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 89.36,
+   "price": 89.26,
    "open": 89.62,
    "prevClose": 89.78,
-   "change": -0.42,
-   "changePct": -0.47,
+   "change": -0.52,
+   "changePct": -0.58,
    "dayHigh": 90.09,
    "dayLow": 88.78,
    "high52": 99.98,
    "low52": 80.82,
-   "volume": 3041948,
+   "volume": 3209519,
    "closes": [
     89.93,
     90.89,
@@ -2605,23 +2605,23 @@
     89.5,
     89.66,
     89.78,
-    89.36
+    89.26
    ]
   },
   "EWU": {
    "name": "iShares MSCI United Kingdom ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 45.89,
+   "price": 45.87,
    "open": 45.98,
    "prevClose": 45.82,
-   "change": 0.07,
-   "changePct": 0.15,
+   "change": 0.05,
+   "changePct": 0.11,
    "dayHigh": 46.05,
    "dayLow": 45.76,
    "high52": 49.39,
    "low52": 43.59,
-   "volume": 700546,
+   "volume": 714207,
    "closes": [
     46.64,
     46.76,
@@ -2645,23 +2645,23 @@
     46.49,
     46.14,
     45.82,
-    45.89
+    45.87
    ]
   },
   "EWY": {
    "name": "iShares MSCI South Korea ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 123.2,
+   "price": 123.09,
    "open": 124.32,
    "prevClose": 123.73,
-   "change": -0.53,
-   "changePct": -0.43,
+   "change": -0.64,
+   "changePct": -0.52,
    "dayHigh": 125.01,
    "dayLow": 122.53,
    "high52": 220.89,
    "low52": 100.85,
-   "volume": 5515377,
+   "volume": 5974339,
    "closes": [
     144.75,
     149.04,
@@ -2685,23 +2685,23 @@
     124.96,
     124.86,
     123.73,
-    123.2
+    123.08
    ]
   },
   "EZU": {
    "name": "iShares MSCI Eurozone ETF",
    "exchange": "Cboe US",
    "type": "ETF",
-   "price": 63.33,
+   "price": 63.27,
    "open": 63.76,
    "prevClose": 63.83,
-   "change": -0.5,
-   "changePct": -0.78,
+   "change": -0.56,
+   "changePct": -0.88,
    "dayHigh": 63.76,
    "dayLow": 63.08,
    "high52": 72.2,
    "low52": 59.92,
-   "volume": 685606,
+   "volume": 705960,
    "closes": [
     63.75,
     63.99,
@@ -2725,23 +2725,23 @@
     64.48,
     64.14,
     63.83,
-    63.33
+    63.26
    ]
   },
   "F": {
    "name": "Ford Motor Company",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 12.43,
+   "price": 12.39,
    "open": 12.37,
    "prevClose": 12.43,
-   "change": 0,
-   "changePct": 0,
+   "change": -0.04,
+   "changePct": -0.32,
    "dayHigh": 12.44,
    "dayLow": 12.27,
    "high52": 17.78,
    "low52": 11.05,
-   "volume": 23103333,
+   "volume": 24253889,
    "closes": [
     12.31,
     12.32,
@@ -2765,23 +2765,23 @@
     12.55,
     12.52,
     12.43,
-    12.43
+    12.39
    ]
   },
   "FAS": {
    "name": "Direxion Daily Financial Bull 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 146.6,
+   "price": 146.11,
    "open": 150.11,
    "prevClose": 151.02,
-   "change": -4.42,
-   "changePct": -2.93,
+   "change": -4.91,
+   "changePct": -3.25,
    "dayHigh": 150.6,
    "dayLow": 144.8,
    "high52": 195.77,
    "low52": 106.91,
-   "volume": 174813,
+   "volume": 190662,
    "closes": [
     163.97,
     163.42,
@@ -2805,23 +2805,23 @@
     155.94,
     155.19,
     151.02,
-    146.6
+    146.11
    ]
   },
   "FAZ": {
    "name": "Direxion Daily Financial Bear 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 35.54,
+   "price": 35.65,
    "open": 34.76,
    "prevClose": 34.57,
-   "change": 0.97,
-   "changePct": 2.81,
+   "change": 1.08,
+   "changePct": 3.12,
    "dayHigh": 35.96,
    "dayLow": 34.73,
    "high52": 56.37,
    "low52": 27.75,
-   "volume": 897231,
+   "volume": 921120,
    "closes": [
     32.46,
     32.56,
@@ -2845,23 +2845,23 @@
     33.61,
     33.59,
     34.57,
-    35.54
+    35.65
    ]
   },
   "FEZ": {
    "name": "State Street SPDR EURO STOXX 50 ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 62.65,
+   "price": 62.57,
    "open": 63.04,
    "prevClose": 63.2,
-   "change": -0.55,
-   "changePct": -0.87,
+   "change": -0.63,
+   "changePct": -1,
    "dayHigh": 63.12,
    "dayLow": 62.38,
    "high52": 72.36,
    "low52": 59.57,
-   "volume": 2175523,
+   "volume": 2251700,
    "closes": [
     63.3,
     63.53,
@@ -2885,23 +2885,23 @@
     63.68,
     63.47,
     63.2,
-    62.65
+    62.57
    ]
   },
   "FIVE": {
    "name": "Five Below, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 165.19,
+   "price": 164.7,
    "open": 164.51,
    "prevClose": 165.23,
-   "change": -0.04,
-   "changePct": -0.02,
+   "change": -0.53,
+   "changePct": -0.32,
    "dayHigh": 165.82,
    "dayLow": 163.58,
    "high52": 263.88,
    "low52": 163.58,
-   "volume": 555298,
+   "volume": 587492,
    "closes": [
     216.06,
     213.24,
@@ -2925,23 +2925,23 @@
     166.65,
     166.64,
     165.23,
-    165.18
+    164.7
    ]
   },
   "FLKR": {
    "name": "Franklin FTSE South Korea ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 45.72,
+   "price": 45.7,
    "open": 46.1,
    "prevClose": 46.02,
-   "change": -0.3,
-   "changePct": -0.65,
+   "change": -0.32,
+   "changePct": -0.7,
    "dayHigh": 46.35,
    "dayLow": 45.47,
    "high52": 72.49,
    "low52": 33.01,
-   "volume": 354301,
+   "volume": 360919,
    "closes": [
     47.82,
     49.27,
@@ -2965,23 +2965,23 @@
     46.39,
     46.34,
     46.02,
-    45.72
+    45.7
    ]
   },
   "FUBO": {
    "name": "FuboTV Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 5.49,
+   "price": 5.45,
    "open": 5.61,
    "prevClose": 5.67,
-   "change": -0.18,
-   "changePct": -3.17,
+   "change": -0.22,
+   "changePct": -3.88,
    "dayHigh": 5.7,
    "dayLow": 5.36,
    "high52": 33.42,
    "low52": 4.24,
-   "volume": 887376,
+   "volume": 942722,
    "closes": [
     5.27,
     5.47,
@@ -3005,23 +3005,23 @@
     6.35,
     5.81,
     5.67,
-    5.49
+    5.45
    ]
   },
   "FXI": {
    "name": "iShares China Large-Cap ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 31.76,
+   "price": 31.75,
    "open": 31.85,
    "prevClose": 31.45,
-   "change": 0.31,
-   "changePct": 0.99,
+   "change": 0.3,
+   "changePct": 0.95,
    "dayHigh": 31.98,
    "dayLow": 31.7,
    "high52": 41.17,
    "low52": 30.17,
-   "volume": 11777392,
+   "volume": 12968831,
    "closes": [
     31.78,
     31.75,
@@ -3045,23 +3045,23 @@
     31.42,
     31.21,
     31.45,
-    31.76
+    31.75
    ]
   },
   "GAP": {
    "name": "The Gap, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 18.49,
+   "price": 18.47,
    "open": 18.42,
    "prevClose": 18.58,
-   "change": -0.09,
-   "changePct": -0.48,
+   "change": -0.11,
+   "changePct": -0.59,
    "dayHigh": 18.5,
    "dayLow": 18.19,
    "high52": 29.36,
    "low52": 18.11,
-   "volume": 3172614,
+   "volume": 3400234,
    "closes": [
     23.22,
     23.34,
@@ -3085,23 +3085,23 @@
     18.99,
     18.88,
     18.58,
-    18.49
+    18.47
    ]
   },
   "GE": {
    "name": "GE Aerospace",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 340.28,
+   "price": 339.83,
    "open": 347.88,
    "prevClose": 351.43,
-   "change": -11.15,
-   "changePct": -3.17,
+   "change": -11.6,
+   "changePct": -3.3,
    "dayHigh": 348.22,
    "dayLow": 338.6,
    "high52": 388.84,
    "low52": 268.91,
-   "volume": 1947333,
+   "volume": 2070400,
    "closes": [
     331.7,
     337.01,
@@ -3125,23 +3125,23 @@
     359.23,
     354.47,
     351.43,
-    340.28
+    339.83
    ]
   },
   "GM": {
    "name": "General Motors Company",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 90.63,
+   "price": 90.29,
    "open": 90.15,
    "prevClose": 90.63,
-   "change": 0,
-   "changePct": 0,
+   "change": -0.34,
+   "changePct": -0.38,
    "dayHigh": 90.72,
    "dayLow": 89.41,
    "high52": 93.7,
    "low52": 70.43,
-   "volume": 2554036,
+   "volume": 2705284,
    "closes": [
     84.43,
     85.62,
@@ -3165,23 +3165,23 @@
     90.83,
     90.62,
     90.63,
-    90.63
+    90.29
    ]
   },
   "GOOG": {
    "name": "Alphabet Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 277.21,
+   "price": 276.45,
    "open": 276.89,
    "prevClose": 278.39,
-   "change": -1.18,
-   "changePct": -0.42,
+   "change": -1.94,
+   "changePct": -0.7,
    "dayHigh": 278.25,
    "dayLow": 274.68,
    "high52": 404.47,
    "low52": 255.83,
-   "volume": 7893751,
+   "volume": 8251769,
    "closes": [
     291.78,
     296.6,
@@ -3205,23 +3205,23 @@
     285.76,
     281.75,
     278.39,
-    277.2
+    276.45
    ]
   },
   "GOOGL": {
    "name": "Alphabet Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 280.74,
+   "price": 279.87,
    "open": 280.45,
    "prevClose": 282.05,
-   "change": -1.31,
-   "changePct": -0.46,
+   "change": -2.18,
+   "changePct": -0.77,
    "dayHigh": 281.88,
-   "dayLow": 277.95,
+   "dayLow": 277.96,
    "high52": 408.61,
    "low52": 259,
-   "volume": 11208345,
+   "volume": 11646637,
    "closes": [
     295.16,
     299.98,
@@ -3245,23 +3245,23 @@
     290.16,
     285.55,
     282.05,
-    280.74
+    279.87
    ]
   },
   "GPRO": {
    "name": "GoPro, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 0.71,
+   "price": 0.7,
    "open": 0.73,
    "prevClose": 0.75,
-   "change": -0.04,
-   "changePct": -5.33,
+   "change": -0.05,
+   "changePct": -6.67,
    "dayHigh": 0.77,
    "dayLow": 0.67,
    "high52": 2.05,
    "low52": 0.45,
-   "volume": 27314663,
+   "volume": 27766090,
    "closes": [
     0.53,
     0.52,
@@ -3285,23 +3285,23 @@
     0.9,
     0.78,
     0.75,
-    0.71
+    0.7
    ]
   },
   "GRMN": {
    "name": "Garmin Ltd.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 285.93,
+   "price": 285.17,
    "open": 287.01,
    "prevClose": 287.82,
-   "change": -1.89,
-   "changePct": -0.66,
+   "change": -2.65,
+   "changePct": -0.92,
    "dayHigh": 287.73,
    "dayLow": 283.05,
    "high52": 314.28,
    "low52": 197.61,
-   "volume": 150551,
+   "volume": 163312,
    "closes": [
     287.02,
     292.72,
@@ -3325,7 +3325,7 @@
     286.43,
     285.73,
     287.82,
-    285.93
+    285.17
    ]
   },
   "GXC": {
@@ -3341,7 +3341,7 @@
    "dayLow": 77.57,
    "high52": 105,
    "low52": 74.12,
-   "volume": 18184,
+   "volume": 18396,
    "closes": [
     78.75,
     78.65,
@@ -3372,16 +3372,16 @@
    "name": "Hasbro, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 105.86,
+   "price": 105.87,
    "open": 103.9,
    "prevClose": 103.9,
-   "change": 1.96,
-   "changePct": 1.89,
+   "change": 1.97,
+   "changePct": 1.9,
    "dayHigh": 106.13,
    "dayLow": 103.2,
    "high52": 124.62,
    "low52": 75.19,
-   "volume": 944239,
+   "volume": 1052083,
    "closes": [
     112.06,
     110.7,
@@ -3405,23 +3405,23 @@
     108.33,
     106.37,
     103.9,
-    105.86
+    105.87
    ]
   },
   "HD": {
    "name": "The Home Depot, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 319.47,
+   "price": 318.58,
    "open": 322,
    "prevClose": 324.49,
-   "change": -5.02,
-   "changePct": -1.55,
+   "change": -5.91,
+   "changePct": -1.82,
    "dayHigh": 322.97,
    "dayLow": 316.38,
    "high52": 397.63,
    "low52": 277.15,
-   "volume": 1734770,
+   "volume": 1833061,
    "closes": [
     355.29,
     355.28,
@@ -3445,7 +3445,7 @@
     331.55,
     330.36,
     324.49,
-    319.47
+    318.58
    ]
   },
   "HEWJ": {
@@ -3461,7 +3461,7 @@
    "dayLow": 58.63,
    "high52": 67.27,
    "low52": 52.86,
-   "volume": 85464,
+   "volume": 86794,
    "closes": [
     61.41,
     62.71,
@@ -3485,23 +3485,23 @@
     59.09,
     59.1,
     58.94,
-    58.98
+    58.97
    ]
   },
   "HOG": {
    "name": "Harley-Davidson, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 29.12,
+   "price": 29.1,
    "open": 29.41,
    "prevClose": 29.62,
-   "change": -0.5,
-   "changePct": -1.69,
+   "change": -0.52,
+   "changePct": -1.76,
    "dayHigh": 29.4,
    "dayLow": 28.68,
    "high52": 35.38,
    "low52": 17.09,
-   "volume": 684898,
+   "volume": 769667,
    "closes": [
     33.95,
     33.6,
@@ -3525,23 +3525,23 @@
     30.14,
     30.15,
     29.62,
-    29.12
+    29.09
    ]
   },
   "HOOD": {
    "name": "Robinhood Markets, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 70.41,
+   "price": 69.86,
    "open": 71.29,
    "prevClose": 70.28,
-   "change": 0.13,
-   "changePct": 0.18,
+   "change": -0.42,
+   "changePct": -0.6,
    "dayHigh": 72.3,
-   "dayLow": 69.14,
+   "dayLow": 69.15,
    "high52": 126.74,
    "low52": 61.26,
-   "volume": 10539973,
+   "volume": 10988554,
    "closes": [
     69.31,
     73.83,
@@ -3565,23 +3565,23 @@
     73.83,
     72.07,
     70.28,
-    70.41
+    69.86
    ]
   },
   "IBB": {
    "name": "iShares Biotechnology ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 216.89,
+   "price": 216.72,
    "open": 217.61,
    "prevClose": 218.23,
-   "change": -1.34,
-   "changePct": -0.61,
+   "change": -1.51,
+   "changePct": -0.69,
    "dayHigh": 218.35,
    "dayLow": 215.75,
    "high52": 229.9,
    "low52": 159.68,
-   "volume": 892788,
+   "volume": 967327,
    "closes": [
     220.49,
     219.51,
@@ -3605,23 +3605,23 @@
     220.68,
     220.34,
     218.23,
-    216.88
+    216.72
    ]
   },
   "IBM": {
    "name": "International Business Machines Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 279.51,
+   "price": 278.66,
    "open": 284.68,
    "prevClose": 285.59,
-   "change": -6.08,
-   "changePct": -2.13,
+   "change": -6.93,
+   "changePct": -2.43,
    "dayHigh": 285.1,
    "dayLow": 277.54,
    "high52": 332.46,
    "low52": 199.19,
-   "volume": 1815989,
+   "volume": 1934162,
    "closes": [
     245.24,
     246.54,
@@ -3645,23 +3645,23 @@
     281.79,
     284.51,
     285.59,
-    279.51
+    278.66
    ]
   },
   "IEUR": {
    "name": "iShares Core MSCI Europe ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 71.44,
+   "price": 71.41,
    "open": 71.69,
    "prevClose": 71.82,
-   "change": -0.38,
-   "changePct": -0.53,
+   "change": -0.41,
+   "changePct": -0.57,
    "dayHigh": 71.89,
    "dayLow": 71.18,
    "high52": 78.9,
    "low52": 67.14,
-   "volume": 563675,
+   "volume": 590138,
    "closes": [
     72.56,
     72.75,
@@ -3685,23 +3685,23 @@
     72.63,
     72.19,
     71.82,
-    71.44
+    71.41
    ]
   },
   "IHI": {
    "name": "iShares U.S. Medical Devices ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 56.66,
+   "price": 56.69,
    "open": 56.83,
    "prevClose": 57.08,
-   "change": -0.42,
-   "changePct": -0.74,
+   "change": -0.39,
+   "changePct": -0.68,
    "dayHigh": 57.03,
    "dayLow": 56.48,
    "high52": 64.71,
    "low52": 47.37,
-   "volume": 1016537,
+   "volume": 1086991,
    "closes": [
     57.23,
     56.52,
@@ -3725,23 +3725,23 @@
     57.37,
     56.99,
     57.08,
-    56.66
+    56.69
    ]
   },
   "INDA": {
    "name": "iShares MSCI India ETF",
    "exchange": "Cboe US",
    "type": "ETF",
-   "price": 51.12,
+   "price": 51.13,
    "open": 51.36,
    "prevClose": 51.13,
-   "change": -0.01,
-   "changePct": -0.02,
+   "change": 0,
+   "changePct": 0,
    "dayHigh": 51.39,
    "dayLow": 51.1,
    "high52": 54.58,
    "low52": 45.21,
-   "volume": 4592477,
+   "volume": 4861520,
    "closes": [
     53.43,
     52.97,
@@ -3765,23 +3765,23 @@
     51.74,
     51.54,
     51.13,
-    51.12
+    51.13
    ]
   },
   "INDY": {
    "name": "iShares India 50 ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 43.26,
+   "price": 43.24,
    "open": 43.42,
    "prevClose": 43.24,
-   "change": 0.02,
-   "changePct": 0.05,
+   "change": 0,
+   "changePct": 0,
    "dayHigh": 43.56,
    "dayLow": 43.21,
    "high52": 49.54,
    "low52": 39.9,
-   "volume": 176656,
+   "volume": 182832,
    "closes": [
     48.02,
     47.43,
@@ -3805,23 +3805,23 @@
     43.85,
     43.57,
     43.24,
-    43.26
+    43.24
    ]
   },
   "INTC": {
    "name": "Intel Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 55.31,
+   "price": 54.93,
    "open": 56.3,
    "prevClose": 56.57,
-   "change": -1.26,
-   "changePct": -2.23,
+   "change": -1.64,
+   "changePct": -2.9,
    "dayHigh": 56.77,
    "dayLow": 54.8,
    "high52": 142.35,
    "low52": 37.76,
-   "volume": 34903272,
+   "volume": 37475813,
    "closes": [
     59.2,
     62.54,
@@ -3845,7 +3845,7 @@
     58.44,
     57.5,
     56.57,
-    55.31
+    54.92
    ]
   },
   "IRBT": {
@@ -3868,16 +3868,16 @@
    "name": "Intuitive Surgical, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 427.28,
+   "price": 428.18,
    "open": 429.95,
    "prevClose": 429.76,
-   "change": -2.48,
-   "changePct": -0.58,
+   "change": -1.58,
+   "changePct": -0.37,
    "dayHigh": 430.9,
    "dayLow": 425.41,
    "high52": 603.88,
    "low52": 328.57,
-   "volume": 609436,
+   "volume": 669647,
    "closes": [
     428.83,
     416.49,
@@ -3901,23 +3901,23 @@
     436.4,
     432.49,
     429.76,
-    427.27
+    428.18
    ]
   },
   "ITA": {
    "name": "iShares U.S. Aerospace & Defense ETF",
    "exchange": "Cboe US",
    "type": "ETF",
-   "price": 73.31,
+   "price": 73.17,
    "open": 74.51,
    "prevClose": 74.83,
-   "change": -1.52,
-   "changePct": -2.03,
+   "change": -1.66,
+   "changePct": -2.22,
    "dayHigh": 74.64,
    "dayLow": 72.83,
    "high52": 85.53,
    "low52": 65.79,
-   "volume": 1019951,
+   "volume": 1058411,
    "closes": [
     71.19,
     72.13,
@@ -3941,23 +3941,23 @@
     75.52,
     75.04,
     74.83,
-    73.31
+    73.17
    ]
   },
   "IYF": {
    "name": "iShares U.S. Financials ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 125.02,
+   "price": 124.98,
    "open": 125.78,
    "prevClose": 126.04,
-   "change": -1.02,
-   "changePct": -0.81,
+   "change": -1.06,
+   "changePct": -0.84,
    "dayHigh": 125.72,
    "dayLow": 124.63,
    "high52": 139.09,
    "low52": 113.62,
-   "volume": 119878,
+   "volume": 124280,
    "closes": [
     131.01,
     131.11,
@@ -3981,23 +3981,23 @@
     127.4,
     127.22,
     126.04,
-    125.02
+    124.98
    ]
   },
   "JBLU": {
    "name": "JetBlue Airways Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 2.96,
+   "price": 2.92,
    "open": 3.22,
    "prevClose": 3.35,
-   "change": -0.39,
-   "changePct": -11.64,
+   "change": -0.43,
+   "changePct": -12.84,
    "dayHigh": 3.23,
-   "dayLow": 2.93,
+   "dayLow": 2.91,
    "high52": 6.62,
    "low52": 2.16,
-   "volume": 24885316,
+   "volume": 29988163,
    "closes": [
     3.85,
     3.8,
@@ -4021,23 +4021,23 @@
     3.31,
     3.33,
     3.35,
-    2.95
+    2.91
    ]
   },
   "JNJ": {
    "name": "Johnson & Johnson",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 256.69,
+   "price": 256.55,
    "open": 257.55,
    "prevClose": 257.93,
-   "change": -1.24,
-   "changePct": -0.48,
+   "change": -1.38,
+   "changePct": -0.54,
    "dayHigh": 258.05,
    "dayLow": 256.03,
    "high52": 290.25,
    "low52": 200.91,
-   "volume": 1546631,
+   "volume": 1640521,
    "closes": [
     270.96,
     265.81,
@@ -4061,23 +4061,23 @@
     259.13,
     259.8,
     257.93,
-    256.69
+    256.55
    ]
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 305.07,
+   "price": 304.7,
    "open": 307.58,
    "prevClose": 308.22,
-   "change": -3.15,
-   "changePct": -1.02,
+   "change": -3.52,
+   "changePct": -1.14,
    "dayHigh": 307.77,
    "dayLow": 303.75,
    "high52": 366.5,
    "low52": 279.1,
-   "volume": 2272847,
+   "volume": 2431962,
    "closes": [
     322.31,
     324.11,
@@ -4101,7 +4101,7 @@
     311.42,
     311.19,
     308.22,
-    305.07
+    304.7
    ]
   },
   "JPXN": {
@@ -4117,7 +4117,7 @@
    "dayLow": 98.04,
    "high52": 105.69,
    "low52": 86.74,
-   "volume": 3166,
+   "volume": 3170,
    "closes": [
     98.15,
     99.16,
@@ -4148,16 +4148,16 @@
    "name": "KLA Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 133.93,
+   "price": 133.09,
    "open": 136.2,
    "prevClose": 137.29,
-   "change": -3.36,
-   "changePct": -2.45,
+   "change": -4.2,
+   "changePct": -3.06,
    "dayHigh": 137.46,
    "dayLow": 132.72,
    "high52": 307.37,
    "low52": 122.39,
-   "volume": 3198547,
+   "volume": 3403386,
    "closes": [
     145.97,
     152.66,
@@ -4181,23 +4181,23 @@
     141.76,
     139.43,
     137.29,
-    133.93
+    133.09
    ]
   },
   "KO": {
    "name": "The Coca-Cola Company",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 93.28,
+   "price": 93.23,
    "open": 94.05,
    "prevClose": 94.11,
-   "change": -0.83,
-   "changePct": -0.88,
+   "change": -0.88,
+   "changePct": -0.94,
    "dayHigh": 94.1,
    "dayLow": 93.15,
    "high52": 100.56,
    "low52": 67.27,
-   "volume": 4485127,
+   "volume": 4790167,
    "closes": [
     95.94,
     93.98,
@@ -4221,23 +4221,23 @@
     94.86,
     94.7,
     94.11,
-    93.28
+    93.23
    ]
   },
   "KORU": {
    "name": "Direxion Daily South Korea Bull 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 5.7,
+   "price": 5.69,
    "open": 5.86,
    "prevClose": 5.8,
-   "change": -0.1,
-   "changePct": -1.72,
+   "change": -0.11,
+   "changePct": -1.9,
    "dayHigh": 5.96,
    "dayLow": 5.61,
    "high52": 63.99,
    "low52": 4.4,
-   "volume": 32119563,
+   "volume": 33097626,
    "closes": [
     7.22,
     7.89,
@@ -4261,23 +4261,23 @@
     6.34,
     5.97,
     5.8,
-    5.7
+    5.68
    ]
   },
   "KRE": {
    "name": "State Street SPDR S&P Regional Banking ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 59.91,
+   "price": 59.85,
    "open": 59.94,
    "prevClose": 60.1,
-   "change": -0.19,
-   "changePct": -0.32,
+   "change": -0.25,
+   "changePct": -0.42,
    "dayHigh": 60.12,
    "dayLow": 59.42,
    "high52": 78.35,
    "low52": 59.42,
-   "volume": 17050247,
+   "volume": 18323802,
    "closes": [
     69.42,
     68.89,
@@ -4301,23 +4301,23 @@
     61.48,
     61.18,
     60.1,
-    59.91
+    59.85
    ]
   },
   "KWEB": {
    "name": "KraneShares CSI China Internet ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 21.7,
+   "price": 21.69,
    "open": 21.81,
    "prevClose": 21.56,
-   "change": 0.14,
-   "changePct": 0.65,
+   "change": 0.13,
+   "changePct": 0.6,
    "dayHigh": 21.92,
    "dayLow": 21.61,
    "high52": 37.73,
    "low52": 20.44,
-   "volume": 11413088,
+   "volume": 11983207,
    "closes": [
     21.83,
     21.71,
@@ -4341,23 +4341,23 @@
     22.04,
     21.68,
     21.56,
-    21.7
+    21.68
    ]
   },
   "LAZR": {
    "name": "Tema Photonics & Optical ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 29.46,
+   "price": 29.49,
    "open": 30.22,
    "prevClose": 30.58,
-   "change": -1.12,
-   "changePct": -3.66,
+   "change": -1.09,
+   "changePct": -3.56,
    "dayHigh": 30.58,
    "dayLow": 29.26,
    "high52": 50.82,
    "low52": 21.62,
-   "volume": 42352,
+   "volume": 43653,
    "closes": [
     28,
     29.75,
@@ -4381,23 +4381,23 @@
     30.99,
     30.61,
     30.58,
-    29.46
+    29.49
    ]
   },
   "LCID": {
    "name": "Lucid Group, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 2.84,
+   "price": 2.81,
    "open": 2.67,
    "prevClose": 2.69,
-   "change": 0.15,
-   "changePct": 5.58,
+   "change": 0.12,
+   "changePct": 4.46,
    "dayHigh": 2.84,
    "dayLow": 2.63,
    "high52": 12.17,
    "low52": 2.23,
-   "volume": 7454962,
+   "volume": 7949543,
    "closes": [
     2.75,
     2.83,
@@ -4421,23 +4421,23 @@
     2.86,
     2.82,
     2.69,
-    2.84
+    2.81
    ]
   },
   "LEVI": {
    "name": "Levi Strauss & Co.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 21.55,
+   "price": 21.46,
    "open": 21.45,
    "prevClose": 21.54,
-   "change": 0.01,
-   "changePct": 0.05,
-   "dayHigh": 21.56,
+   "change": -0.08,
+   "changePct": -0.37,
+   "dayHigh": 21.57,
    "dayLow": 21.24,
    "high52": 25.7,
    "low52": 17.72,
-   "volume": 1139187,
+   "volume": 1298019,
    "closes": [
     24.27,
     24.56,
@@ -4461,23 +4461,23 @@
     21.79,
     21.83,
     21.54,
-    21.55
+    21.45
    ]
   },
   "LLY": {
    "name": "Eli Lilly and Company",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 1325.08,
+   "price": 1323.81,
    "open": 1336.93,
    "prevClose": 1339.25,
-   "change": -14.17,
-   "changePct": -1.06,
+   "change": -15.44,
+   "changePct": -1.15,
    "dayHigh": 1345.26,
    "dayLow": 1322.5,
    "high52": 1475.25,
    "low52": 850.51,
-   "volume": 746185,
+   "volume": 803639,
    "closes": [
     1394.32,
     1376.94,
@@ -4501,23 +4501,23 @@
     1346.24,
     1350.39,
     1339.25,
-    1325.08
+    1323.81
    ]
   },
   "LMT": {
    "name": "Lockheed Martin Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 628.33,
+   "price": 628.08,
    "open": 634.9,
    "prevClose": 634.31,
-   "change": -5.98,
-   "changePct": -0.94,
+   "change": -6.23,
+   "changePct": -0.98,
    "dayHigh": 634.9,
    "dayLow": 625.04,
    "high52": 692,
    "low52": 476.54,
-   "volume": 412513,
+   "volume": 450179,
    "closes": [
     610.65,
     599.25,
@@ -4541,23 +4541,23 @@
     623.61,
     627.32,
     634.31,
-    628.33
+    628.08
    ]
   },
   "LRCX": {
    "name": "Lam Research Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 172.18,
+   "price": 170.74,
    "open": 174.8,
    "prevClose": 175.84,
-   "change": -3.66,
-   "changePct": -2.08,
+   "change": -5.1,
+   "changePct": -2.9,
    "dayHigh": 176.4,
    "dayLow": 170.61,
    "high52": 438.5,
    "low52": 170.61,
-   "volume": 4362571,
+   "volume": 4650398,
    "closes": [
     198.08,
     207.14,
@@ -4581,23 +4581,23 @@
     185.93,
     181.22,
     175.84,
-    172.18
+    170.74
    ]
   },
   "LULU": {
    "name": "lululemon athletica inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 98.5,
+   "price": 98.13,
    "open": 96.96,
    "prevClose": 97.86,
-   "change": 0.64,
-   "changePct": 0.65,
+   "change": 0.27,
+   "changePct": 0.28,
    "dayHigh": 98.5,
    "dayLow": 96.54,
    "high52": 217.22,
    "low52": 87.81,
-   "volume": 1549824,
+   "volume": 1736326,
    "closes": [
     101.06,
     103.89,
@@ -4621,23 +4621,23 @@
     99.08,
     97.78,
     97.86,
-    98.5
+    98.13
    ]
   },
   "LYFT": {
    "name": "Lyft, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 15.49,
+   "price": 15.53,
    "open": 15.29,
    "prevClose": 15.42,
-   "change": 0.07,
-   "changePct": 0.45,
+   "change": 0.11,
+   "changePct": 0.71,
    "dayHigh": 15.62,
    "dayLow": 15.16,
    "high52": 20.15,
    "low52": 12.46,
-   "volume": 4411361,
+   "volume": 4735062,
    "closes": [
     17.42,
     17.34,
@@ -4661,23 +4661,23 @@
     15.99,
     15.65,
     15.42,
-    15.48
+    15.52
    ]
   },
   "M": {
    "name": "Macy's, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 17.14,
+   "price": 17.09,
    "open": 17.15,
    "prevClose": 17.36,
-   "change": -0.22,
-   "changePct": -1.27,
+   "change": -0.27,
+   "changePct": -1.56,
    "dayHigh": 17.3,
    "dayLow": 16.9,
    "high52": 26.59,
    "low52": 16.69,
-   "volume": 4793033,
+   "volume": 5191209,
    "closes": [
     24.71,
     24.78,
@@ -4701,23 +4701,23 @@
     17.87,
     17.84,
     17.36,
-    17.14
+    17.08
    ]
   },
   "MA": {
    "name": "Mastercard Incorporated",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 665.42,
+   "price": 665.25,
    "open": 676.11,
    "prevClose": 676.52,
-   "change": -11.1,
-   "changePct": -1.64,
+   "change": -11.27,
+   "changePct": -1.67,
    "dayHigh": 676.11,
    "dayLow": 663.42,
    "high52": 686,
    "low52": 464.52,
-   "volume": 1035521,
+   "volume": 1247071,
    "closes": [
     663.77,
     661.42,
@@ -4741,23 +4741,23 @@
     682.01,
     683.18,
     676.52,
-    665.42
+    665.25
    ]
   },
   "MAR": {
    "name": "Marriott International, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 399.1,
+   "price": 398.97,
    "open": 407.17,
    "prevClose": 408.38,
-   "change": -9.28,
-   "changePct": -2.27,
+   "change": -9.41,
+   "changePct": -2.3,
    "dayHigh": 407.37,
    "dayLow": 397.05,
    "high52": 435.5,
    "low52": 308.31,
-   "volume": 321867,
+   "volume": 357051,
    "closes": [
     420.95,
     427.64,
@@ -4781,23 +4781,23 @@
     406.12,
     408.67,
     408.38,
-    399.1
+    398.96
    ]
   },
   "MAT": {
    "name": "Mattel, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 14.01,
+   "price": 14.04,
    "open": 13.65,
    "prevClose": 13.72,
-   "change": 0.29,
-   "changePct": 2.11,
-   "dayHigh": 14.03,
+   "change": 0.32,
+   "changePct": 2.33,
+   "dayHigh": 14.05,
    "dayLow": 13.58,
    "high52": 22.48,
    "low52": 12.4,
-   "volume": 1922497,
+   "volume": 2152168,
    "closes": [
     14.18,
     13.74,
@@ -4821,23 +4821,23 @@
     14.35,
     13.93,
     13.72,
-    14.01
+    14.04
    ]
   },
   "MCD": {
    "name": "McDonald's Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 288.1,
+   "price": 288.28,
    "open": 287.78,
    "prevClose": 288.72,
-   "change": -0.62,
-   "changePct": -0.21,
-   "dayHigh": 288.1,
+   "change": -0.44,
+   "changePct": -0.15,
+   "dayHigh": 288.49,
    "dayLow": 286.03,
    "high52": 341.75,
    "low52": 229.2,
-   "volume": 858565,
+   "volume": 925725,
    "closes": [
     278.42,
     271.82,
@@ -4861,23 +4861,23 @@
     287.81,
     290.14,
     288.72,
-    288.1
+    288.28
    ]
   },
   "MCHI": {
    "name": "iShares MSCI China ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 47.35,
+   "price": 47.31,
    "open": 47.47,
    "prevClose": 46.88,
-   "change": 0.47,
-   "changePct": 1,
+   "change": 0.43,
+   "changePct": 0.92,
    "dayHigh": 47.62,
    "dayLow": 47.24,
    "high52": 64.91,
    "low52": 45.17,
-   "volume": 1315915,
+   "volume": 1351942,
    "closes": [
     47.75,
     47.71,
@@ -4901,23 +4901,23 @@
     46.89,
     46.63,
     46.88,
-    47.35
+    47.31
    ]
   },
   "META": {
    "name": "Meta Platforms, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 698.95,
+   "price": 698.08,
    "open": 704.09,
    "prevClose": 705.19,
-   "change": -6.24,
-   "changePct": -0.88,
+   "change": -7.11,
+   "changePct": -1.01,
    "dayHigh": 705,
    "dayLow": 693.25,
    "high52": 779.82,
    "low52": 520.26,
-   "volume": 5268843,
+   "volume": 5686815,
    "closes": [
     633.47,
     647.97,
@@ -4941,23 +4941,23 @@
     729.11,
     722.07,
     705.19,
-    698.95
+    698.08
    ]
   },
   "MRK": {
    "name": "Merck & Co., Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 136.99,
+   "price": 136.94,
    "open": 137,
    "prevClose": 137.2,
-   "change": -0.21,
-   "changePct": -0.15,
+   "change": -0.26,
+   "changePct": -0.19,
    "dayHigh": 137.66,
    "dayLow": 136.37,
    "high52": 156.92,
    "low52": 104.43,
-   "volume": 3223686,
+   "volume": 3429376,
    "closes": [
     142.16,
     141.1,
@@ -4981,23 +4981,23 @@
     138.22,
     138.08,
     137.2,
-    136.99
+    136.94
    ]
   },
   "MRVL": {
    "name": "Marvell Technology, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 155.57,
+   "price": 154.16,
    "open": 157.05,
    "prevClose": 157.96,
-   "change": -2.39,
-   "changePct": -1.51,
+   "change": -3.8,
+   "changePct": -2.41,
    "dayHigh": 158.45,
    "dayLow": 153.62,
    "high52": 329.88,
    "low52": 70.69,
-   "volume": 7221509,
+   "volume": 7613454,
    "closes": [
     144.93,
     153.67,
@@ -5021,23 +5021,23 @@
     161.91,
     159.62,
     157.96,
-    155.57
+    154.16
    ]
   },
   "MSFT": {
    "name": "Microsoft Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 457.17,
+   "price": 456.24,
    "open": 461.39,
    "prevClose": 462.17,
-   "change": -5,
-   "changePct": -1.08,
+   "change": -5.93,
+   "changePct": -1.28,
    "dayHigh": 462.6,
-   "dayLow": 452.99,
+   "dayLow": 452.97,
    "high52": 559.15,
    "low52": 349.2,
-   "volume": 6936247,
+   "volume": 7335738,
    "closes": [
     487.2,
     475.46,
@@ -5061,23 +5061,23 @@
     463.73,
     461.84,
     462.17,
-    457.17
+    456.24
    ]
   },
   "MU": {
    "name": "Micron Technology, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 682.13,
+   "price": 676.7,
    "open": 685.58,
    "prevClose": 698.22,
-   "change": -16.09,
-   "changePct": -2.3,
+   "change": -21.52,
+   "changePct": -3.08,
    "dayHigh": 698,
-   "dayLow": 676.86,
+   "dayLow": 676.26,
    "high52": 1255,
    "low52": 294.86,
-   "volume": 20449534,
+   "volume": 21358344,
    "closes": [
     690.46,
     731.58,
@@ -5101,23 +5101,23 @@
     746.26,
     712.35,
     698.22,
-    682.13
+    676.7
    ]
   },
   "MUFG": {
    "name": "Mitsubishi UFJ Financial Group, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 18.74,
+   "price": 18.73,
    "open": 18.91,
    "prevClose": 18.88,
-   "change": -0.14,
-   "changePct": -0.74,
+   "change": -0.15,
+   "changePct": -0.79,
    "dayHigh": 18.91,
    "dayLow": 18.66,
    "high52": 24.26,
    "low52": 15.85,
-   "volume": 1628295,
+   "volume": 1737033,
    "closes": [
     20.09,
     20.45,
@@ -5141,23 +5141,23 @@
     18.99,
     19,
     18.88,
-    18.74
+    18.73
    ]
   },
   "NET": {
    "name": "Cloudflare, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 410.95,
+   "price": 408.91,
    "open": 419.13,
    "prevClose": 417.01,
-   "change": -6.06,
-   "changePct": -1.45,
+   "change": -8.1,
+   "changePct": -1.94,
    "dayHigh": 422.43,
    "dayLow": 404.54,
    "high52": 428.15,
    "low52": 158.83,
-   "volume": 1839343,
+   "volume": 1909743,
    "closes": [
     331.75,
     332.5,
@@ -5181,23 +5181,23 @@
     393.82,
     397.54,
     417.01,
-    410.95
+    408.91
    ]
   },
   "NFLX": {
    "name": "Netflix, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 62.2,
+   "price": 62.21,
    "open": 62.08,
    "prevClose": 62.28,
-   "change": -0.08,
-   "changePct": -0.13,
+   "change": -0.07,
+   "changePct": -0.11,
    "dayHigh": 62.41,
    "dayLow": 61.47,
    "high52": 108.95,
    "low52": 56.56,
-   "volume": 18005261,
+   "volume": 19159105,
    "closes": [
     61.58,
     61.02,
@@ -5221,23 +5221,23 @@
     64.6,
     63.03,
     62.28,
-    62.2
+    62.21
    ]
   },
   "NIO": {
    "name": "NIO Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 2.52,
+   "price": 2.53,
    "open": 2.51,
    "prevClose": 2.5,
-   "change": 0.02,
-   "changePct": 0.8,
+   "change": 0.03,
+   "changePct": 1.2,
    "dayHigh": 2.54,
    "dayLow": 2.46,
    "high52": 7,
    "low52": 2.25,
-   "volume": 33439847,
+   "volume": 34139853,
    "closes": [
     2.89,
     2.68,
@@ -5261,23 +5261,23 @@
     2.54,
     2.53,
     2.5,
-    2.52
+    2.53
    ]
   },
   "NKE": {
    "name": "NIKE, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 32.38,
+   "price": 32.35,
    "open": 32.17,
    "prevClose": 32.47,
-   "change": -0.09,
-   "changePct": -0.28,
+   "change": -0.12,
+   "changePct": -0.37,
    "dayHigh": 32.51,
    "dayLow": 32.04,
    "high52": 68.49,
    "low52": 31.33,
-   "volume": 16195799,
+   "volume": 17056216,
    "closes": [
     36.27,
     35.36,
@@ -5301,23 +5301,23 @@
     33.69,
     33.42,
     32.47,
-    32.38
+    32.35
    ]
   },
   "NOC": {
    "name": "Northrop Grumman Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 584.55,
+   "price": 584.24,
    "open": 588.03,
    "prevClose": 587.76,
-   "change": -3.21,
-   "changePct": -0.55,
+   "change": -3.52,
+   "changePct": -0.6,
    "dayHigh": 588.09,
    "dayLow": 580.02,
    "high52": 774,
    "low52": 470.06,
-   "volume": 183991,
+   "volume": 204899,
    "closes": [
     558.59,
     554.95,
@@ -5341,23 +5341,23 @@
     580.26,
     582.75,
     587.76,
-    584.55
+    584.24
    ]
   },
   "NVD": {
    "name": "Graniteshares 2x Short NVDA Daily ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 4.53,
+   "price": 4.56,
    "open": 4.49,
    "prevClose": 4.4,
-   "change": 0.13,
-   "changePct": 2.95,
+   "change": 0.16,
+   "changePct": 3.64,
    "dayHigh": 4.59,
    "dayLow": 4.41,
    "high52": 10.62,
    "low52": 2.82,
-   "volume": 55776777,
+   "volume": 56575133,
    "closes": [
     4.5,
     4.25,
@@ -5381,23 +5381,23 @@
     4.66,
     4.19,
     4.4,
-    4.53
+    4.56
    ]
   },
   "NVDA": {
    "name": "NVIDIA Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 134.76,
+   "price": 134.23,
    "open": 135.46,
    "prevClose": 136.67,
-   "change": -1.91,
-   "changePct": -1.4,
+   "change": -2.44,
+   "changePct": -1.79,
    "dayHigh": 136.64,
    "dayLow": 133.91,
    "high52": 243.37,
    "low52": 118.25,
-   "volume": 102817312,
+   "volume": 107504118,
    "closes": [
     152.55,
     156.67,
@@ -5421,23 +5421,23 @@
     141.85,
     140.11,
     136.67,
-    134.76
+    134.23
    ]
   },
   "NVDL": {
    "name": "GraniteShares 2x Long NVDA Daily ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 10.22,
+   "price": 10.15,
    "open": 10.32,
    "prevClose": 10.51,
-   "change": -0.29,
-   "changePct": -2.76,
+   "change": -0.36,
+   "changePct": -3.43,
    "dayHigh": 10.51,
    "dayLow": 10.1,
    "high52": 43.27,
    "low52": 8.3,
-   "volume": 24994867,
+   "volume": 25985254,
    "closes": [
     14.07,
     14.9,
@@ -5461,23 +5461,23 @@
     11.67,
     11.07,
     10.51,
-    10.22
+    10.15
    ]
   },
   "NVO": {
    "name": "Novo Nordisk A/S",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 39.56,
+   "price": 39.59,
    "open": 39.66,
    "prevClose": 39.83,
-   "change": -0.27,
-   "changePct": -0.68,
+   "change": -0.24,
+   "changePct": -0.6,
    "dayHigh": 39.77,
    "dayLow": 39.35,
    "high52": 64.16,
    "low52": 35.12,
-   "volume": 4732266,
+   "volume": 5082341,
    "closes": [
     41.14,
     40.78,
@@ -5501,23 +5501,23 @@
     40.55,
     40.31,
     39.83,
-    39.56
+    39.58
    ]
   },
   "NXPI": {
    "name": "NXP Semiconductors N.V.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 260.51,
+   "price": 258.89,
    "open": 265.8,
    "prevClose": 266.3,
-   "change": -5.79,
-   "changePct": -2.17,
+   "change": -7.41,
+   "changePct": -2.78,
    "dayHigh": 266.82,
-   "dayLow": 259.11,
+   "dayLow": 258.8,
    "high52": 339.95,
    "low52": 184.68,
-   "volume": 860928,
+   "volume": 934162,
    "closes": [
     257.75,
     270.27,
@@ -5541,23 +5541,23 @@
     271.95,
     269.14,
     266.3,
-    260.51
+    258.89
    ]
   },
   "OIH": {
    "name": "VanEck Oil Services ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 347.74,
+   "price": 346.97,
    "open": 352.86,
    "prevClose": 348.86,
-   "change": -1.12,
-   "changePct": -0.32,
+   "change": -1.89,
+   "changePct": -0.54,
    "dayHigh": 353.83,
    "dayLow": 344.92,
    "high52": 459.28,
    "low52": 283.16,
-   "volume": 140884,
+   "volume": 150792,
    "closes": [
     359.17,
     366.93,
@@ -5581,7 +5581,7 @@
     353.43,
     355.27,
     348.86,
-    347.74
+    346.97
    ]
   },
   "OPEN": {
@@ -5597,7 +5597,7 @@
    "dayLow": 1.07,
    "high52": 7.92,
    "low52": 0.85,
-   "volume": 46067837,
+   "volume": 49027173,
    "closes": [
     1.16,
     1.18,
@@ -5628,16 +5628,16 @@
    "name": "Oracle Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 110.97,
+   "price": 110.44,
    "open": 112.87,
    "prevClose": 113.42,
-   "change": -2.45,
-   "changePct": -2.16,
+   "change": -2.98,
+   "changePct": -2.63,
    "dayHigh": 113.76,
    "dayLow": 109.5,
    "high52": 250.25,
    "low52": 92.27,
-   "volume": 14334478,
+   "volume": 14904224,
    "closes": [
     110.44,
     109.23,
@@ -5661,23 +5661,23 @@
     117.71,
     115.26,
     113.42,
-    110.97
+    110.44
    ]
   },
   "PDD": {
    "name": "PDD Holdings Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 86.35,
+   "price": 86.34,
    "open": 85.75,
    "prevClose": 86.02,
-   "change": 0.33,
-   "changePct": 0.38,
+   "change": 0.32,
+   "changePct": 0.37,
    "dayHigh": 86.6,
    "dayLow": 85.75,
    "high52": 125.36,
    "low52": 71.94,
-   "volume": 2205107,
+   "volume": 2316457,
    "closes": [
     88.16,
     88.7,
@@ -5701,23 +5701,23 @@
     89.34,
     88.15,
     86.02,
-    86.35
+    86.34
    ]
   },
   "PENN": {
    "name": "PENN Entertainment, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 17.11,
+   "price": 17.07,
    "open": 16.95,
    "prevClose": 17.13,
-   "change": -0.02,
-   "changePct": -0.12,
+   "change": -0.06,
+   "changePct": -0.35,
    "dayHigh": 17.25,
    "dayLow": 16.82,
    "high52": 22.36,
    "low52": 11.65,
-   "volume": 1146528,
+   "volume": 1248911,
    "closes": [
     18.68,
     18.5,
@@ -5741,23 +5741,23 @@
     17.75,
     17.81,
     17.13,
-    17.1
+    17.07
    ]
   },
   "PEP": {
    "name": "PepsiCo, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 139.21,
+   "price": 139.32,
    "open": 138.73,
    "prevClose": 138.78,
-   "change": 0.43,
-   "changePct": 0.31,
+   "change": 0.54,
+   "changePct": 0.39,
    "dayHigh": 139.54,
    "dayLow": 138.49,
    "high52": 171.48,
    "low52": 123.47,
-   "volume": 2033567,
+   "volume": 2178592,
    "closes": [
     142.19,
     141.28,
@@ -5781,7 +5781,7 @@
     141.34,
     141.85,
     138.78,
-    139.21
+    139.32
    ]
   },
   "PFE": {
@@ -5797,7 +5797,7 @@
    "dayLow": 26.24,
    "high52": 31.44,
    "low52": 23.62,
-   "volume": 12705434,
+   "volume": 13464856,
    "closes": [
     28.59,
     28.27,
@@ -5828,16 +5828,16 @@
    "name": "The Procter & Gamble Company",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 172.44,
+   "price": 172.6,
    "open": 173.41,
    "prevClose": 173.85,
-   "change": -1.41,
-   "changePct": -0.81,
+   "change": -1.25,
+   "changePct": -0.72,
    "dayHigh": 173.43,
    "dayLow": 172.06,
    "high52": 178.24,
    "low52": 137.62,
-   "volume": 1934129,
+   "volume": 2087398,
    "closes": [
     172.96,
     172.02,
@@ -5861,23 +5861,23 @@
     175.35,
     175.31,
     173.85,
-    172.44
+    172.6
    ]
   },
   "PLAY": {
    "name": "Dave & Buster's Entertainment, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 11.12,
+   "price": 11.09,
    "open": 10.73,
    "prevClose": 10.69,
-   "change": 0.43,
-   "changePct": 4.02,
-   "dayHigh": 11.17,
+   "change": 0.4,
+   "changePct": 3.74,
+   "dayHigh": 11.2,
    "dayLow": 10.54,
    "high52": 22.1,
    "low52": 4.89,
-   "volume": 1957652,
+   "volume": 2128355,
    "closes": [
     6.67,
     6.12,
@@ -5901,23 +5901,23 @@
     10.03,
     9.95,
     10.69,
-    11.11
+    11.09
    ]
   },
   "PLNT": {
    "name": "Planet Fitness, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 54.13,
+   "price": 54.14,
    "open": 54.75,
    "prevClose": 54.83,
-   "change": -0.7,
-   "changePct": -1.28,
+   "change": -0.69,
+   "changePct": -1.26,
    "dayHigh": 55.23,
    "dayLow": 54.02,
    "high52": 110.53,
    "low52": 37.03,
-   "volume": 547364,
+   "volume": 599431,
    "closes": [
     58.19,
     57,
@@ -5941,23 +5941,23 @@
     55.46,
     54.8,
     54.83,
-    54.13
+    54.14
    ]
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 211.21,
+   "price": 210.77,
    "open": 214.29,
    "prevClose": 212.92,
-   "change": -1.71,
-   "changePct": -0.8,
+   "change": -2.15,
+   "changePct": -1.01,
    "dayHigh": 215.2,
    "dayLow": 207.15,
    "high52": 216.19,
    "low52": 106.37,
-   "volume": 10789205,
+   "volume": 11179128,
    "closes": [
     168.39,
     180.55,
@@ -5981,23 +5981,23 @@
     206.82,
     208.53,
     212.92,
-    211.21
+    210.77
    ]
   },
   "PLUG": {
    "name": "Plug Power Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 1.01,
+   "price": 1.02,
    "open": 1.05,
    "prevClose": 1.06,
-   "change": -0.05,
-   "changePct": -4.72,
+   "change": -0.04,
+   "changePct": -3.77,
    "dayHigh": 1.06,
    "dayLow": 1.01,
    "high52": 4.33,
    "low52": 0.83,
-   "volume": 35872197,
+   "volume": 37290187,
    "closes": [
     1.09,
     1.15,
@@ -6021,23 +6021,23 @@
     1.08,
     1.07,
     1.06,
-    1.01
+    1.02
    ]
   },
   "PTON": {
    "name": "Peloton Interactive, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 5.5,
+   "price": 5.47,
    "open": 5.6,
    "prevClose": 5.62,
-   "change": -0.12,
-   "changePct": -2.14,
+   "change": -0.15,
+   "changePct": -2.67,
    "dayHigh": 5.61,
-   "dayLow": 5.48,
+   "dayLow": 5.46,
    "high52": 7.02,
    "low52": 3.65,
-   "volume": 4654546,
+   "volume": 5165751,
    "closes": [
     5.65,
     5.63,
@@ -6061,23 +6061,23 @@
     5.8,
     5.68,
     5.62,
-    5.5
+    5.47
    ]
   },
   "PYPL": {
    "name": "PayPal Holdings, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 54.35,
+   "price": 54.28,
    "open": 55.73,
    "prevClose": 55.84,
-   "change": -1.49,
-   "changePct": -2.67,
+   "change": -1.56,
+   "changePct": -2.79,
    "dayHigh": 55.78,
    "dayLow": 53.86,
    "high52": 62.73,
    "low52": 38.46,
-   "volume": 5964321,
+   "volume": 6196117,
    "closes": [
     59.16,
     59.64,
@@ -6101,23 +6101,23 @@
     56.81,
     56.49,
     55.84,
-    54.35
+    54.28
    ]
   },
   "QCOM": {
    "name": "QUALCOMM Incorporated",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 157.76,
+   "price": 156.86,
    "open": 159.82,
    "prevClose": 160.38,
-   "change": -2.62,
-   "changePct": -1.63,
+   "change": -3.52,
+   "changePct": -2.19,
    "dayHigh": 160.7,
    "dayLow": 156.31,
    "high52": 259.92,
    "low52": 121.99,
-   "volume": 2720619,
+   "volume": 2990185,
    "closes": [
     170.73,
     170.67,
@@ -6141,23 +6141,23 @@
     164.41,
     163.08,
     160.38,
-    157.76
+    156.86
    ]
   },
   "QQQ": {
    "name": "Invesco QQQ Trust",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 662.65,
+   "price": 660.58,
    "open": 668.35,
    "prevClose": 669.63,
-   "change": -6.98,
-   "changePct": -1.04,
+   "change": -9.05,
+   "changePct": -1.35,
    "dayHigh": 669.53,
    "dayLow": 656.97,
    "high52": 762.86,
    "low52": 555.6,
-   "volume": 27219080,
+   "volume": 28163664,
    "closes": [
     658.15,
     670.01,
@@ -6181,23 +6181,23 @@
     678.67,
     674.72,
     669.63,
-    662.65
+    660.58
    ]
   },
   "QS": {
    "name": "QuantumScape Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 2.55,
+   "price": 2.53,
    "open": 2.5,
    "prevClose": 2.53,
-   "change": 0.02,
-   "changePct": 0.79,
+   "change": 0,
+   "changePct": 0,
    "dayHigh": 2.56,
    "dayLow": 2.44,
    "high52": 11.93,
    "low52": 2.44,
-   "volume": 13615610,
+   "volume": 14529487,
    "closes": [
     3.06,
     3.17,
@@ -6221,23 +6221,23 @@
     2.62,
     2.59,
     2.53,
-    2.55
+    2.53
    ]
   },
   "RBLX": {
    "name": "Roblox Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 78.89,
+   "price": 78.53,
    "open": 78.62,
    "prevClose": 79.05,
-   "change": -0.16,
-   "changePct": -0.2,
+   "change": -0.52,
+   "changePct": -0.66,
    "dayHigh": 80.12,
    "dayLow": 77.36,
    "high52": 91.09,
    "low52": 33.88,
-   "volume": 3593003,
+   "volume": 4056373,
    "closes": [
     56.69,
     58.03,
@@ -6261,23 +6261,23 @@
     78.48,
     78.98,
     79.05,
-    78.89
+    78.53
    ]
   },
   "RH": {
    "name": "RH",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 51.94,
+   "price": 51.55,
    "open": 51.75,
    "prevClose": 52.31,
-   "change": -0.37,
-   "changePct": -0.71,
+   "change": -0.76,
+   "changePct": -1.45,
    "dayHigh": 52.43,
    "dayLow": 50.34,
    "high52": 239.4,
    "low52": 50.34,
-   "volume": 1653701,
+   "volume": 1806284,
    "closes": [
     104.98,
     105.67,
@@ -6301,23 +6301,23 @@
     55.06,
     54.27,
     52.31,
-    51.94
+    51.55
    ]
   },
   "RIG": {
    "name": "Transocean Ltd.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 4.68,
+   "price": 4.7,
    "open": 4.73,
    "prevClose": 4.64,
-   "change": 0.04,
-   "changePct": 0.86,
+   "change": 0.06,
+   "changePct": 1.29,
    "dayHigh": 4.74,
    "dayLow": 4.61,
    "high52": 7.66,
    "low52": 4.08,
-   "volume": 23339539,
+   "volume": 25402296,
    "closes": [
     5.08,
     5.21,
@@ -6341,23 +6341,23 @@
     4.88,
     4.79,
     4.64,
-    4.68
+    4.7
    ]
   },
   "RIVN": {
    "name": "Rivian Automotive, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 12.95,
+   "price": 12.76,
    "open": 12.69,
    "prevClose": 12.73,
-   "change": 0.22,
-   "changePct": 1.73,
+   "change": 0.03,
+   "changePct": 0.24,
    "dayHigh": 12.96,
    "dayLow": 12.45,
    "high52": 20.95,
    "low52": 10.28,
-   "volume": 24483477,
+   "volume": 25842728,
    "closes": [
     12.24,
     12.46,
@@ -6381,23 +6381,23 @@
     12.71,
     12.8,
     12.73,
-    12.95
+    12.76
    ]
   },
   "RKLB": {
    "name": "Rocket Lab Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 52.19,
+   "price": 51.63,
    "open": 53.09,
    "prevClose": 53.46,
-   "change": -1.27,
-   "changePct": -2.38,
+   "change": -1.83,
+   "changePct": -3.42,
    "dayHigh": 53.86,
    "dayLow": 51.22,
    "high52": 151,
    "low52": 42.12,
-   "volume": 9547994,
+   "volume": 10185202,
    "closes": [
     54.27,
     58.19,
@@ -6421,23 +6421,23 @@
     54.21,
     53.67,
     53.46,
-    52.19
+    51.63
    ]
   },
   "RTX": {
    "name": "RTX Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 207.23,
+   "price": 207.07,
    "open": 209.05,
    "prevClose": 209.3,
-   "change": -2.07,
-   "changePct": -0.99,
+   "change": -2.23,
+   "changePct": -1.07,
    "dayHigh": 209.41,
    "dayLow": 206.07,
    "high52": 226.88,
    "low52": 170.78,
-   "volume": 1376259,
+   "volume": 1492893,
    "closes": [
     199.02,
     200.21,
@@ -6461,23 +6461,23 @@
     210.25,
     208.96,
     209.3,
-    207.23
+    207.07
    ]
   },
   "SAP": {
    "name": "SAP SE",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 205.21,
+   "price": 205.08,
    "open": 207.36,
    "prevClose": 206.68,
-   "change": -1.47,
-   "changePct": -0.71,
+   "change": -1.6,
+   "changePct": -0.77,
    "dayHigh": 206.93,
    "dayLow": 203.5,
    "high52": 255.9,
    "low52": 144.97,
-   "volume": 386912,
+   "volume": 418505,
    "closes": [
     207.14,
     205.54,
@@ -6501,23 +6501,23 @@
     204.8,
     206.49,
     206.68,
-    205.21
+    205.07
    ]
   },
   "SBUX": {
    "name": "Starbucks Corporation",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 105.54,
+   "price": 105.57,
    "open": 106.92,
    "prevClose": 107.37,
-   "change": -1.83,
-   "changePct": -1.7,
+   "change": -1.8,
+   "changePct": -1.68,
    "dayHigh": 107.05,
    "dayLow": 104.48,
    "high52": 112.12,
    "low52": 83.02,
-   "volume": 2511809,
+   "volume": 2701622,
    "closes": [
     109.26,
     109.47,
@@ -6541,23 +6541,23 @@
     107.89,
     107.82,
     107.37,
-    105.54
+    105.57
    ]
   },
   "SCJ": {
    "name": "iShares MSCI Japan Small-Cap ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 102.32,
+   "price": 102.46,
    "open": 102.61,
    "prevClose": 102.69,
-   "change": -0.37,
-   "changePct": -0.36,
-   "dayHigh": 103.12,
-   "dayLow": 101.67,
+   "change": -0.23,
+   "changePct": -0.22,
+   "dayHigh": 103.05,
+   "dayLow": 101.73,
    "high52": 111.44,
    "low52": 91.77,
-   "volume": 58167,
+   "volume": 60080,
    "closes": [
     102.15,
     103.13,
@@ -6581,23 +6581,23 @@
     102.49,
     103.25,
     102.69,
-    102.32
+    102.46
    ]
   },
   "SHAK": {
    "name": "Shake Shack Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 63.58,
+   "price": 63.43,
    "open": 63.51,
    "prevClose": 63.89,
-   "change": -0.31,
-   "changePct": -0.49,
-   "dayHigh": 63.69,
+   "change": -0.46,
+   "changePct": -0.72,
+   "dayHigh": 63.76,
    "dayLow": 61.84,
    "high52": 107.46,
    "low52": 51.6,
-   "volume": 853105,
+   "volume": 914684,
    "closes": [
     80.44,
     78.53,
@@ -6621,23 +6621,23 @@
     63.47,
     63.94,
     63.89,
-    63.58
+    63.43
    ]
   },
   "SHOP": {
    "name": "Shopify Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 172.86,
+   "price": 171.84,
    "open": 174.58,
    "prevClose": 176.06,
-   "change": -3.2,
-   "changePct": -1.82,
+   "change": -4.22,
+   "changePct": -2.4,
    "dayHigh": 174.94,
    "dayLow": 169.3,
    "high52": 184.5,
    "low52": 94,
-   "volume": 4663614,
+   "volume": 4893013,
    "closes": [
     136.86,
     140.88,
@@ -6661,23 +6661,23 @@
     175.07,
     177.28,
     176.06,
-    172.86
+    171.84
    ]
   },
   "SIRI": {
    "name": "Sirius XM Holdings Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 33.03,
+   "price": 33.1,
    "open": 33.06,
    "prevClose": 33.21,
-   "change": -0.18,
-   "changePct": -0.54,
+   "change": -0.11,
+   "changePct": -0.33,
    "dayHigh": 33.24,
    "dayLow": 32.75,
    "high52": 34.45,
    "low52": 19.77,
-   "volume": 934571,
+   "volume": 1038760,
    "closes": [
     32.5,
     33.01,
@@ -6701,23 +6701,23 @@
     33.55,
     33.57,
     33.21,
-    33.03
+    33.1
    ]
   },
   "SLB": {
    "name": "SLB N.V.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 46.89,
+   "price": 46.71,
    "open": 47.51,
    "prevClose": 47.07,
-   "change": -0.18,
-   "changePct": -0.38,
+   "change": -0.36,
+   "changePct": -0.76,
    "dayHigh": 47.97,
    "dayLow": 46.38,
    "high52": 60.46,
    "low52": 38.07,
-   "volume": 4514681,
+   "volume": 4884282,
    "closes": [
     49.42,
     49.58,
@@ -6741,23 +6741,23 @@
     47.4,
     47.66,
     47.07,
-    46.88
+    46.71
    ]
   },
   "SMH": {
    "name": "VanEck Semiconductor ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 430.71,
+   "price": 428.49,
    "open": 435.23,
    "prevClose": 437.14,
-   "change": -6.43,
-   "changePct": -1.47,
+   "change": -8.65,
+   "changePct": -1.98,
    "dayHigh": 437.6,
    "dayLow": 427.43,
    "high52": 671.83,
    "low52": 359.86,
-   "volume": 4759080,
+   "volume": 5137608,
    "closes": [
     449.22,
     467.13,
@@ -6781,23 +6781,23 @@
     451.88,
     444.03,
     437.14,
-    430.71
+    428.48
    ]
   },
   "SMIN": {
    "name": "iShares MSCI India Small-Cap ETF",
    "exchange": "Cboe US",
    "type": "ETF",
-   "price": 69.22,
+   "price": 69.2,
    "open": 69.64,
    "prevClose": 69.34,
-   "change": -0.12,
-   "changePct": -0.17,
+   "change": -0.14,
+   "changePct": -0.2,
    "dayHigh": 69.6,
    "dayLow": 69.05,
    "high52": 73.09,
    "low52": 57.78,
-   "volume": 94373,
+   "volume": 96115,
    "closes": [
     72.41,
     71.92,
@@ -6821,23 +6821,23 @@
     70.7,
     70.59,
     69.34,
-    69.22
+    69.2
    ]
   },
   "SNAP": {
    "name": "Snap Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 5.66,
+   "price": 5.62,
    "open": 5.83,
    "prevClose": 5.9,
-   "change": -0.24,
-   "changePct": -4.07,
+   "change": -0.28,
+   "changePct": -4.75,
    "dayHigh": 5.88,
    "dayLow": 5.53,
    "high52": 9.07,
    "low52": 3.81,
-   "volume": 24211441,
+   "volume": 25737883,
    "closes": [
     5.35,
     5.94,
@@ -6861,7 +6861,7 @@
     5.66,
     5.58,
     5.9,
-    5.66
+    5.61
    ]
   },
   "SNBR": {
@@ -6884,16 +6884,16 @@
    "name": "Snowflake Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 313.9,
+   "price": 312.53,
    "open": 308.8,
    "prevClose": 306.89,
-   "change": 7.01,
-   "changePct": 2.28,
+   "change": 5.64,
+   "changePct": 1.84,
    "dayHigh": 316.22,
    "dayLow": 306.56,
    "high52": 384.56,
    "low52": 118.3,
-   "volume": 2921109,
+   "volume": 3102923,
    "closes": [
     291.21,
     299.72,
@@ -6917,7 +6917,7 @@
     302.31,
     303.62,
     306.89,
-    313.9
+    312.53
    ]
   },
   "SONO": {
@@ -6933,7 +6933,7 @@
    "dayLow": 19.02,
    "high52": 21,
    "low52": 12.44,
-   "volume": 673962,
+   "volume": 741121,
    "closes": [
     17.93,
     18.21,
@@ -6964,16 +6964,16 @@
    "name": "Sony Group Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 26.28,
+   "price": 26.29,
    "open": 26.38,
    "prevClose": 26.39,
-   "change": -0.11,
-   "changePct": -0.42,
+   "change": -0.1,
+   "changePct": -0.38,
    "dayHigh": 26.39,
    "dayLow": 26.16,
    "high52": 28.65,
    "low52": 19.32,
-   "volume": 2576917,
+   "volume": 2795954,
    "closes": [
     27.81,
     27.12,
@@ -6997,23 +6997,23 @@
     26.39,
     26.4,
     26.39,
-    26.27
+    26.29
    ]
   },
   "SOUN": {
    "name": "SoundHound AI, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 2.55,
+   "price": 2.51,
    "open": 2.53,
    "prevClose": 2.55,
-   "change": 0,
-   "changePct": 0,
+   "change": -0.04,
+   "changePct": -1.57,
    "dayHigh": 2.55,
    "dayLow": 2.42,
    "high52": 12.31,
    "low52": 2.24,
-   "volume": 24582032,
+   "volume": 25844847,
    "closes": [
     2.83,
     3.06,
@@ -7037,23 +7037,23 @@
     2.55,
     2.68,
     2.55,
-    2.55
+    2.51
    ]
   },
   "SOXL": {
    "name": "Direxion Daily Semiconductor Bull 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 33.52,
+   "price": 32.9,
    "open": 34.69,
    "prevClose": 35.42,
-   "change": -1.9,
-   "changePct": -5.36,
+   "change": -2.52,
+   "changePct": -7.11,
    "dayHigh": 35.4,
    "dayLow": 32.7,
    "high52": 302,
    "low52": 24.61,
-   "volume": 139349954,
+   "volume": 144838013,
    "closes": [
     39.6,
     45.67,
@@ -7077,23 +7077,23 @@
     39.64,
     37.2,
     35.42,
-    33.52
+    32.9
    ]
   },
   "SOXS": {
    "name": "Direxion Daily Semiconductor Bear 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 42.06,
+   "price": 42.78,
    "open": 40.76,
    "prevClose": 39.85,
-   "change": 2.21,
-   "changePct": 5.55,
+   "change": 2.93,
+   "changePct": 7.35,
    "dayHigh": 42.99,
    "dayLow": 39.98,
    "high52": 582,
    "low52": 28.46,
-   "volume": 63419722,
+   "volume": 65564171,
    "closes": [
     48.93,
     41.48,
@@ -7117,23 +7117,23 @@
     36.15,
     38.06,
     39.85,
-    42.06
+    42.78
    ]
   },
   "SPCE": {
    "name": "Virgin Galactic Holdings, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 1.1,
+   "price": 1.09,
    "open": 1.12,
    "prevClose": 1.05,
-   "change": 0.05,
-   "changePct": 4.76,
+   "change": 0.04,
+   "changePct": 3.81,
    "dayHigh": 1.18,
    "dayLow": 1.06,
    "high52": 8.9,
    "low52": 0.93,
-   "volume": 13636076,
+   "volume": 13969412,
    "closes": [
     1.15,
     1.17,
@@ -7157,23 +7157,23 @@
     1.12,
     1.08,
     1.05,
-    1.1
+    1.09
    ]
   },
   "SPOT": {
    "name": "Spotify Technology S.A.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 622.41,
+   "price": 622.72,
    "open": 620.05,
    "prevClose": 622.88,
-   "change": -0.47,
-   "changePct": -0.08,
+   "change": -0.16,
+   "changePct": -0.03,
    "dayHigh": 624.32,
    "dayLow": 618.29,
    "high52": 657.49,
    "low52": 405,
-   "volume": 417037,
+   "volume": 457883,
    "closes": [
     622.55,
     625.15,
@@ -7197,23 +7197,23 @@
     619.51,
     624.92,
     622.88,
-    622.41
+    622.72
    ]
   },
   "SPXL": {
    "name": "Direxion Daily S&P500 Bull 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 215.69,
+   "price": 214.35,
    "open": 220.29,
    "prevClose": 221.78,
-   "change": -6.09,
-   "changePct": -2.75,
+   "change": -7.43,
+   "changePct": -3.35,
    "dayHigh": 221.11,
    "dayLow": 211.61,
    "high52": 303.18,
    "low52": 168.04,
-   "volume": 1867788,
+   "volume": 1941229,
    "closes": [
     237.56,
     244.48,
@@ -7237,23 +7237,23 @@
     230.83,
     227.93,
     221.78,
-    215.68
+    214.35
    ]
   },
   "SPXS": {
    "name": "Direxion Daily S&P 500 Bear 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 27.86,
+   "price": 28.02,
    "open": 27.3,
    "prevClose": 27.1,
-   "change": 0.76,
-   "changePct": 2.8,
+   "change": 0.92,
+   "changePct": 3.39,
    "dayHigh": 28.37,
    "dayLow": 27.21,
    "high52": 44.83,
    "low52": 23.04,
-   "volume": 7591353,
+   "volume": 8592015,
    "closes": [
     27.28,
     26.48,
@@ -7277,23 +7277,23 @@
     26.1,
     26.37,
     27.1,
-    27.86
+    28.02
    ]
   },
   "SPXU": {
    "name": "ProShares UltraPro Short S&P500",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 38.48,
+   "price": 38.71,
    "open": 37.7,
    "prevClose": 37.42,
-   "change": 1.06,
-   "changePct": 2.83,
+   "change": 1.29,
+   "changePct": 3.45,
    "dayHigh": 39.17,
    "dayLow": 37.6,
    "high52": 62.85,
    "low52": 32.38,
-   "volume": 3883828,
+   "volume": 4426148,
    "closes": [
     38.3,
     37.17,
@@ -7317,23 +7317,23 @@
     36.05,
     36.42,
     37.42,
-    38.48
+    38.71
    ]
   },
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF Trust",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 723.19,
+   "price": 721.74,
    "open": 728.3,
    "prevClose": 729.61,
-   "change": -6.42,
-   "changePct": -0.88,
+   "change": -7.87,
+   "changePct": -1.08,
    "dayHigh": 729.18,
    "dayLow": 718.71,
    "high52": 781.62,
    "low52": 629.28,
-   "volume": 32613616,
+   "volume": 35382908,
    "closes": [
     732.92,
     739.05,
@@ -7357,23 +7357,23 @@
     738.58,
     736.27,
     729.61,
-    723.18
+    721.74
    ]
   },
   "SQQQ": {
    "name": "ProShares UltraPro Short QQQ",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 41.4,
+   "price": 41.76,
    "open": 40.38,
    "prevClose": 40.05,
-   "change": 1.35,
-   "changePct": 3.37,
+   "change": 1.71,
+   "changePct": 4.27,
    "dayHigh": 42.4,
    "dayLow": 40.15,
    "high52": 90.72,
    "low52": 31.42,
-   "volume": 34546346,
+   "volume": 36571524,
    "closes": [
     44.23,
     41.87,
@@ -7397,7 +7397,7 @@
     38.46,
     39.16,
     40.05,
-    41.4
+    41.76
    ]
   },
   "SSNLF": {
@@ -7443,16 +7443,16 @@
    "name": "Direxion Daily Technology Bull 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 90.65,
+   "price": 89.5,
    "open": 93.53,
    "prevClose": 94.35,
-   "change": -3.7,
-   "changePct": -3.92,
+   "change": -4.85,
+   "changePct": -5.14,
    "dayHigh": 94.37,
    "dayLow": 88.31,
    "high52": 275.4,
    "low52": 74.51,
-   "volume": 956998,
+   "volume": 1041380,
    "closes": [
     115.21,
     122.7,
@@ -7476,23 +7476,23 @@
     98.17,
     96.32,
     94.35,
-    90.65
+    89.5
    ]
   },
   "TECS": {
    "name": "Direxion Daily Technology Bear 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 70.15,
+   "price": 70.87,
    "open": 68.11,
    "prevClose": 67.6,
-   "change": 2.55,
-   "changePct": 3.77,
+   "change": 3.27,
+   "changePct": 4.84,
    "dayHigh": 71.72,
    "dayLow": 67.46,
    "high52": 240.4,
    "low52": 46.4,
-   "volume": 241388,
+   "volume": 264131,
    "closes": [
     76.14,
     71.4,
@@ -7516,23 +7516,23 @@
     65.45,
     66.13,
     67.6,
-    70.15
+    70.87
    ]
   },
   "TGT": {
    "name": "Target Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 157.04,
+   "price": 156.7,
    "open": 157.16,
    "prevClose": 158.41,
-   "change": -1.37,
-   "changePct": -0.86,
+   "change": -1.71,
+   "changePct": -1.08,
    "dayHigh": 157.71,
    "dayLow": 154.97,
    "high52": 180.86,
    "low52": 97.07,
-   "volume": 1927569,
+   "volume": 2072380,
    "closes": [
     170.99,
     171.28,
@@ -7556,23 +7556,23 @@
     162.17,
     161.96,
     158.41,
-    157.04
+    156.7
    ]
   },
   "TLRY": {
    "name": "Tilray Brands, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 1.68,
+   "price": 1.67,
    "open": 1.75,
    "prevClose": 1.77,
-   "change": -0.09,
-   "changePct": -5.08,
+   "change": -0.1,
+   "changePct": -5.65,
    "dayHigh": 1.78,
    "dayLow": 1.64,
    "high52": 10.13,
    "low52": 1.64,
-   "volume": 5744395,
+   "volume": 6194577,
    "closes": [
     1.94,
     2.03,
@@ -7596,23 +7596,23 @@
     1.72,
     1.72,
     1.77,
-    1.68
+    1.67
    ]
   },
   "TM": {
    "name": "Toyota Motor Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 222.14,
+   "price": 221.96,
    "open": 222.34,
    "prevClose": 222.43,
-   "change": -0.29,
-   "changePct": -0.13,
+   "change": -0.47,
+   "changePct": -0.21,
    "dayHigh": 222.97,
    "dayLow": 221.01,
    "high52": 248.9,
    "low52": 166.1,
-   "volume": 122027,
+   "volume": 130414,
    "closes": [
     212.51,
     213.65,
@@ -7636,23 +7636,23 @@
     219.08,
     219.86,
     222.43,
-    222.14
+    221.96
    ]
   },
   "TMUS": {
    "name": "T-Mobile US, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 168.9,
+   "price": 168.94,
    "open": 168.6,
    "prevClose": 168.08,
-   "change": 0.82,
-   "changePct": 0.49,
-   "dayHigh": 168.93,
+   "change": 0.86,
+   "changePct": 0.51,
+   "dayHigh": 169.25,
    "dayLow": 167.8,
    "high52": 224.75,
    "low52": 143.75,
-   "volume": 886640,
+   "volume": 951652,
    "closes": [
     169.1,
     170.31,
@@ -7676,23 +7676,23 @@
     171.25,
     171.6,
     168.08,
-    168.9
+    168.94
    ]
   },
   "TQQQ": {
    "name": "ProShares UltraPro QQQ",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 50.11,
+   "price": 49.65,
    "open": 51.43,
    "prevClose": 51.82,
-   "change": -1.71,
-   "changePct": -3.3,
+   "change": -2.17,
+   "changePct": -4.19,
    "dayHigh": 51.72,
    "dayLow": 48.81,
    "high52": 88.09,
    "low52": 37.32,
-   "volume": 57810683,
+   "volume": 60403898,
    "closes": [
     50.37,
     53.13,
@@ -7716,23 +7716,23 @@
     54.01,
     53.01,
     51.82,
-    50.11
+    49.65
    ]
   },
   "TRIP": {
    "name": "Tripadvisor, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 7.08,
+   "price": 7.05,
    "open": 7.07,
    "prevClose": 7.14,
-   "change": -0.06,
-   "changePct": -0.84,
+   "change": -0.09,
+   "changePct": -1.26,
    "dayHigh": 7.1,
    "dayLow": 6.9,
    "high52": 15.23,
    "low52": 6.78,
-   "volume": 1561636,
+   "volume": 1696517,
    "closes": [
     8.07,
     7.99,
@@ -7756,23 +7756,23 @@
     7.44,
     7.23,
     7.14,
-    7.07
+    7.05
    ]
   },
   "TSLA": {
    "name": "Tesla, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 391.73,
+   "price": 389.44,
    "open": 387.36,
    "prevClose": 387.54,
-   "change": 4.19,
-   "changePct": 1.08,
+   "change": 1.9,
+   "changePct": 0.49,
    "dayHigh": 393.19,
    "dayLow": 383.6,
    "high52": 458.34,
    "low52": 297.38,
-   "volume": 18720731,
+   "volume": 19785995,
    "closes": [
     413.73,
     424.46,
@@ -7796,23 +7796,23 @@
     385.83,
     384.24,
     387.54,
-    391.73
+    389.44
    ]
   },
   "TSLL": {
    "name": "Direxion Daily TSLA Bull 2X Shares",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 9.74,
+   "price": 9.63,
    "open": 9.49,
    "prevClose": 9.53,
-   "change": 0.21,
-   "changePct": 2.2,
+   "change": 0.1,
+   "changePct": 1.05,
    "dayHigh": 9.82,
    "dayLow": 9.34,
    "high52": 19.83,
    "low52": 6.7,
-   "volume": 31261006,
+   "volume": 33113433,
    "closes": [
     11.31,
     11.93,
@@ -7836,23 +7836,23 @@
     9.55,
     9.37,
     9.53,
-    9.74
+    9.63
    ]
   },
   "TSLQ": {
    "name": "Tradr 2X Short TSLA Daily ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 11.12,
+   "price": 11.25,
    "open": 11.4,
    "prevClose": 11.35,
-   "change": -0.23,
-   "changePct": -2.03,
+   "change": -0.1,
+   "changePct": -0.88,
    "dayHigh": 11.59,
    "dayLow": 11.04,
    "high52": 29.76,
    "low52": 10.31,
-   "volume": 4460833,
+   "volume": 4709500,
    "closes": [
     12.18,
     11.53,
@@ -7876,23 +7876,23 @@
     11.47,
     11.56,
     11.35,
-    11.11
+    11.25
    ]
   },
   "TSM": {
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 339.61,
+   "price": 338.14,
    "open": 341.83,
    "prevClose": 341.38,
-   "change": -1.77,
-   "changePct": -0.52,
+   "change": -3.24,
+   "changePct": -0.95,
    "dayHigh": 343.03,
    "dayLow": 336.69,
    "high52": 487.47,
    "low52": 311.7,
-   "volume": 5889618,
+   "volume": 6229122,
    "closes": [
     365.37,
     378.32,
@@ -7916,23 +7916,23 @@
     348.03,
     342.59,
     341.38,
-    339.61
+    338.14
    ]
   },
   "TTD": {
    "name": "The Trade Desk, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 14.51,
+   "price": 14.53,
    "open": 14.12,
    "prevClose": 14.23,
-   "change": 0.28,
-   "changePct": 1.97,
+   "change": 0.3,
+   "changePct": 2.11,
    "dayHigh": 14.57,
    "dayLow": 13.97,
    "high52": 40.9,
    "low52": 11.62,
-   "volume": 8641996,
+   "volume": 9305822,
    "closes": [
     14.6,
     14.79,
@@ -7956,23 +7956,23 @@
     15.24,
     14.79,
     14.23,
-    14.51
+    14.53
    ]
   },
   "TXN": {
    "name": "Texas Instruments Incorporated",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 282.89,
+   "price": 281.56,
    "open": 285.07,
    "prevClose": 287.08,
-   "change": -4.19,
-   "changePct": -1.46,
+   "change": -5.52,
+   "changePct": -1.92,
    "dayHigh": 287.25,
-   "dayLow": 280.66,
+   "dayLow": 280.64,
    "high52": 334.03,
    "low52": 174.91,
-   "volume": 1356194,
+   "volume": 1458323,
    "closes": [
     284.44,
     295,
@@ -7996,23 +7996,23 @@
     295.19,
     292.01,
     287.08,
-    282.89
+    281.56
    ]
   },
   "U": {
    "name": "Unity Software Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 52.63,
+   "price": 52.64,
    "open": 52.9,
    "prevClose": 53.2,
-   "change": -0.57,
-   "changePct": -1.07,
+   "change": -0.56,
+   "changePct": -1.05,
    "dayHigh": 53.46,
    "dayLow": 51.77,
    "high52": 56.21,
    "low52": 16.78,
-   "volume": 3595935,
+   "volume": 3756291,
    "closes": [
     51.32,
     53.61,
@@ -8043,16 +8043,16 @@
    "name": "United Airlines Holdings, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 105.62,
+   "price": 105.43,
    "open": 106.42,
    "prevClose": 109.94,
-   "change": -4.32,
-   "changePct": -3.93,
+   "change": -4.51,
+   "changePct": -4.1,
    "dayHigh": 106.91,
    "dayLow": 104.2,
    "high52": 138.77,
    "low52": 84.64,
-   "volume": 2639185,
+   "volume": 2768557,
    "closes": [
     106.79,
     107.18,
@@ -8076,23 +8076,23 @@
     108.1,
     107.88,
     109.94,
-    105.62
+    105.43
    ]
   },
   "UBER": {
    "name": "Uber Technologies, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 58.23,
+   "price": 58.27,
    "open": 57.97,
    "prevClose": 58.27,
-   "change": -0.04,
-   "changePct": -0.07,
+   "change": 0,
+   "changePct": 0,
    "dayHigh": 58.35,
    "dayLow": 57.48,
    "high52": 88.24,
    "low52": 56.13,
-   "volume": 14534858,
+   "volume": 15180417,
    "closes": [
     65.84,
     65.96,
@@ -8116,23 +8116,23 @@
     60.86,
     58.86,
     58.27,
-    58.23
+    58.26
    ]
   },
   "UFO": {
    "name": "Procure Space ETF",
    "exchange": "NASDAQ",
    "type": "ETF",
-   "price": 40.1,
+   "price": 39.98,
    "open": 40.31,
    "prevClose": 40.38,
-   "change": -0.28,
-   "changePct": -0.69,
+   "change": -0.4,
+   "changePct": -0.99,
    "dayHigh": 40.57,
    "dayLow": 39.59,
    "high52": 68.21,
    "low52": 35.04,
-   "volume": 262190,
+   "volume": 273668,
    "closes": [
     39.55,
     40.23,
@@ -8156,23 +8156,23 @@
     41.01,
     40.83,
     40.38,
-    40.1
+    39.98
    ]
   },
   "UNH": {
    "name": "UnitedHealth Group Incorporated",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 348.95,
+   "price": 348.77,
    "open": 348.5,
    "prevClose": 349.5,
-   "change": -0.55,
-   "changePct": -0.16,
+   "change": -0.73,
+   "changePct": -0.21,
    "dayHigh": 351,
    "dayLow": 348.05,
    "high52": 461.62,
    "low52": 255.97,
-   "volume": 2078437,
+   "volume": 2193455,
    "closes": [
     355.13,
     350.6,
@@ -8196,23 +8196,23 @@
     355.21,
     353.85,
     349.5,
-    348.95
+    348.77
    ]
   },
   "UPRO": {
    "name": "ProShares UltraPro S&P500",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 118.01,
+   "price": 117.27,
    "open": 120.57,
    "prevClose": 121.38,
-   "change": -3.37,
-   "changePct": -2.78,
+   "change": -4.11,
+   "changePct": -3.39,
    "dayHigh": 120.93,
    "dayLow": 115.8,
    "high52": 158.63,
    "low52": 88.15,
-   "volume": 2687772,
+   "volume": 2822006,
    "closes": [
     124.26,
     127.82,
@@ -8236,23 +8236,23 @@
     126.08,
     124.76,
     121.38,
-    118.01
+    117.27
    ]
   },
   "URBN": {
    "name": "Urban Outfitters, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 66.14,
+   "price": 65.98,
    "open": 66.22,
    "prevClose": 66.22,
-   "change": -0.08,
-   "changePct": -0.12,
+   "change": -0.24,
+   "changePct": -0.36,
    "dayHigh": 66.4,
    "dayLow": 65.51,
    "high52": 93.64,
    "low52": 59.97,
-   "volume": 875518,
+   "volume": 971755,
    "closes": [
     72.69,
     72.06,
@@ -8276,23 +8276,23 @@
     68.47,
     67.78,
     66.22,
-    66.14
+    65.98
    ]
   },
   "V": {
    "name": "Visa Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 435.47,
+   "price": 435.57,
    "open": 441.73,
    "prevClose": 443.11,
-   "change": -7.64,
-   "changePct": -1.72,
+   "change": -7.54,
+   "changePct": -1.7,
    "dayHigh": 442.87,
    "dayLow": 433.59,
    "high52": 448.63,
    "low52": 293.89,
-   "volume": 2581837,
+   "volume": 2873109,
    "closes": [
     428.75,
     424.97,
@@ -8316,23 +8316,23 @@
     447.08,
     446.89,
     443.11,
-    435.47
+    435.57
    ]
   },
   "VDE": {
    "name": "Vanguard Energy Index Fund ETF Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 173.4,
+   "price": 173.29,
    "open": 175.07,
    "prevClose": 173.1,
-   "change": 0.3,
-   "changePct": 0.17,
+   "change": 0.19,
+   "changePct": 0.11,
    "dayHigh": 175.07,
    "dayLow": 172.67,
    "high52": 195.8,
    "low52": 125.34,
-   "volume": 469678,
+   "volume": 480582,
    "closes": [
     172.57,
     175.2,
@@ -8356,23 +8356,23 @@
     172.34,
     174.56,
     173.1,
-    173.4
+    173.29
    ]
   },
   "VFC": {
    "name": "V.F. Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 17.18,
+   "price": 17.11,
    "open": 17.13,
    "prevClose": 17.33,
-   "change": -0.15,
-   "changePct": -0.87,
+   "change": -0.22,
+   "changePct": -1.27,
    "dayHigh": 17.26,
    "dayLow": 16.94,
    "high52": 22.41,
    "low52": 12.46,
-   "volume": 4265047,
+   "volume": 4670553,
    "closes": [
     20.8,
     20.68,
@@ -8396,23 +8396,23 @@
     17.92,
     17.74,
     17.33,
-    17.17
+    17.11
    ]
   },
   "VFH": {
    "name": "Vanguard Financials Index Fund ETF Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 131.55,
+   "price": 131.42,
    "open": 132.45,
    "prevClose": 132.67,
-   "change": -1.12,
-   "changePct": -0.84,
+   "change": -1.25,
+   "changePct": -0.94,
    "dayHigh": 132.5,
    "dayLow": 130.95,
    "high52": 145.5,
    "low52": 116.67,
-   "volume": 479257,
+   "volume": 552247,
    "closes": [
     137.44,
     137.28,
@@ -8436,23 +8436,23 @@
     134.23,
     134.06,
     132.67,
-    131.55
+    131.42
    ]
   },
   "VGK": {
    "name": "Vanguard FTSE Europe ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 83.82,
+   "price": 83.74,
    "open": 84.26,
    "prevClose": 84.26,
-   "change": -0.44,
-   "changePct": -0.52,
+   "change": -0.52,
+   "changePct": -0.62,
    "dayHigh": 84.26,
    "dayLow": 83.51,
    "high52": 93.29,
    "low52": 78.7,
-   "volume": 1417830,
+   "volume": 1518297,
    "closes": [
     85.46,
     85.64,
@@ -8476,23 +8476,23 @@
     85.22,
     84.73,
     84.26,
-    83.82
+    83.74
    ]
   },
   "VHT": {
    "name": "Vanguard Health Care Index Fund ETF Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 332.32,
+   "price": 332.26,
    "open": 333.96,
    "prevClose": 334.71,
-   "change": -2.39,
-   "changePct": -0.71,
+   "change": -2.45,
+   "changePct": -0.73,
    "dayHigh": 334.53,
    "dayLow": 331.3,
    "high52": 354.83,
    "low52": 264.97,
-   "volume": 197258,
+   "volume": 202825,
    "closes": [
     340.27,
     336.28,
@@ -8516,23 +8516,23 @@
     336.45,
     336.85,
     334.71,
-    332.32
+    332.26
    ]
   },
   "VIS": {
    "name": "Vanguard Industrials Index Fund ETF Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 316.67,
+   "price": 316.03,
    "open": 320.28,
    "prevClose": 321.66,
-   "change": -4.99,
-   "changePct": -1.55,
+   "change": -5.63,
+   "changePct": -1.75,
    "dayHigh": 320.63,
    "dayLow": 314.92,
    "high52": 362.21,
    "low52": 298.33,
-   "volume": 108223,
+   "volume": 110515,
    "closes": [
     320.01,
     325.86,
@@ -8556,23 +8556,23 @@
     325.33,
     324.16,
     321.66,
-    316.67
+    316.03
    ]
   },
   "VTI": {
    "name": "Vanguard Morningstar Total Stock Market ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 356.4,
+   "price": 355.64,
    "open": 358.87,
    "prevClose": 359.52,
-   "change": -3.12,
-   "changePct": -0.87,
+   "change": -3.88,
+   "changePct": -1.08,
    "dayHigh": 359.35,
    "dayLow": 354.07,
    "high52": 385.12,
    "low52": 310.4,
-   "volume": 4656771,
+   "volume": 4858511,
    "closes": [
     361.08,
     364.42,
@@ -8596,7 +8596,7 @@
     363.99,
     362.76,
     359.52,
-    356.39
+    355.64
    ]
   },
   "WEN": {
@@ -8608,11 +8608,11 @@
    "prevClose": 9.9,
    "change": 0.35,
    "changePct": 3.54,
-   "dayHigh": 10.27,
+   "dayHigh": 10.28,
    "dayLow": 9.78,
-   "high52": 10.27,
+   "high52": 10.28,
    "low52": 5.94,
-   "volume": 5694087,
+   "volume": 6183528,
    "closes": [
     9.18,
     9.19,
@@ -8636,23 +8636,23 @@
     9.61,
     9.82,
     9.9,
-    10.25
+    10.24
    ]
   },
   "WFC": {
    "name": "Wells Fargo & Company",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 77.99,
+   "price": 77.85,
    "open": 78.26,
    "prevClose": 78.48,
-   "change": -0.49,
-   "changePct": -0.62,
+   "change": -0.63,
+   "changePct": -0.8,
    "dayHigh": 78.41,
    "dayLow": 77.42,
    "high52": 97.76,
    "low52": 72.52,
-   "volume": 3685323,
+   "volume": 3955313,
    "closes": [
     81.39,
     81.49,
@@ -8676,23 +8676,23 @@
     79.61,
     79.33,
     78.48,
-    77.99
+    77.85
    ]
   },
   "WING": {
    "name": "Wingstop Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 162.41,
+   "price": 162.18,
    "open": 157.67,
    "prevClose": 161.5,
-   "change": 0.91,
-   "changePct": 0.56,
+   "change": 0.68,
+   "changePct": 0.42,
    "dayHigh": 162.92,
    "dayLow": 157.67,
    "high52": 302.8,
    "low52": 95.82,
-   "volume": 375897,
+   "volume": 408869,
    "closes": [
     162.94,
     159.19,
@@ -8716,23 +8716,23 @@
     162.68,
     162.75,
     161.5,
-    162.41
+    162.18
    ]
   },
   "WMT": {
    "name": "Walmart Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 123.22,
+   "price": 123.19,
    "open": 123.5,
    "prevClose": 123.3,
-   "change": -0.08,
-   "changePct": -0.06,
+   "change": -0.11,
+   "changePct": -0.09,
    "dayHigh": 123.61,
    "dayLow": 122.55,
    "high52": 135.16,
    "low52": 102.15,
-   "volume": 5165351,
+   "volume": 5475754,
    "closes": [
     130.03,
     127.35,
@@ -8756,23 +8756,23 @@
     124.33,
     124.61,
     123.3,
-    123.22
+    123.19
    ]
   },
   "WOOF": {
    "name": "Petco Health and Wellness Company, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 1.39,
+   "price": 1.4,
    "open": 1.41,
    "prevClose": 1.41,
-   "change": -0.02,
-   "changePct": -1.42,
+   "change": -0.01,
+   "changePct": -0.71,
    "dayHigh": 1.43,
    "dayLow": 1.37,
    "high52": 3.78,
    "low52": 1.3,
-   "volume": 2091824,
+   "volume": 2277984,
    "closes": [
     2.47,
     2.31,
@@ -8796,23 +8796,23 @@
     1.42,
     1.45,
     1.41,
-    1.39
+    1.4
    ]
   },
   "XLE": {
    "name": "State Street Energy Select Sector SPDR ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 62.74,
+   "price": 62.69,
    "open": 63.31,
    "prevClose": 62.67,
-   "change": 0.07,
-   "changePct": 0.11,
+   "change": 0.02,
+   "changePct": 0.03,
    "dayHigh": 63.4,
    "dayLow": 62.49,
    "high52": 70.15,
    "low52": 44.49,
-   "volume": 16942914,
+   "volume": 18041613,
    "closes": [
     62.22,
     63.09,
@@ -8836,23 +8836,23 @@
     62.3,
     63.11,
     62.67,
-    62.74
+    62.69
    ]
   },
   "XLF": {
    "name": "State Street Financial Select Sector SPDR ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 54.95,
+   "price": 54.89,
    "open": 55.34,
    "prevClose": 55.43,
-   "change": -0.48,
-   "changePct": -0.87,
+   "change": -0.54,
+   "changePct": -0.97,
    "dayHigh": 55.41,
    "dayLow": 54.7,
    "high52": 60.04,
    "low52": 47.67,
-   "volume": 16048267,
+   "volume": 18125164,
    "closes": [
     56.87,
     56.84,
@@ -8876,23 +8876,23 @@
     55.98,
     55.97,
     55.43,
-    54.95
+    54.88
    ]
   },
   "XLI": {
    "name": "State Street Industrial Select Sector SPDR ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 165.39,
+   "price": 165.02,
    "open": 167.15,
    "prevClose": 167.89,
-   "change": -2.5,
-   "changePct": -1.49,
+   "change": -2.87,
+   "changePct": -1.71,
    "dayHigh": 167.36,
    "dayLow": 164.5,
    "high52": 188.19,
    "low52": 154.98,
-   "volume": 4829641,
+   "volume": 5209112,
    "closes": [
     166.95,
     170.02,
@@ -8916,23 +8916,23 @@
     169.66,
     169.13,
     167.89,
-    165.38
+    165.01
    ]
   },
   "XLV": {
    "name": "State Street Health Care Select Sector SPDR ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 179.4,
+   "price": 179.44,
    "open": 180.24,
    "prevClose": 180.7,
-   "change": -1.3,
-   "changePct": -0.72,
+   "change": -1.26,
+   "changePct": -0.7,
    "dayHigh": 180.59,
    "dayLow": 178.94,
    "high52": 192.32,
    "low52": 141.97,
-   "volume": 4761994,
+   "volume": 5039320,
    "closes": [
     183.3,
     180.79,
@@ -8956,23 +8956,23 @@
     181.35,
     181.71,
     180.7,
-    179.4
+    179.43
    ]
   },
   "XOM": {
    "name": "ExxonMobil Holdings Corporation",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 162.96,
+   "price": 162.91,
    "open": 163.59,
    "prevClose": 161.81,
-   "change": 1.15,
-   "changePct": 0.71,
+   "change": 1.1,
+   "changePct": 0.68,
    "dayHigh": 163.46,
    "dayLow": 162.01,
    "high52": 188.5,
    "low52": 118.27,
-   "volume": 6202804,
+   "volume": 6942739,
    "closes": [
     161.5,
     162.11,
@@ -8996,23 +8996,23 @@
     161.4,
     162.84,
     161.81,
-    162.96
+    162.91
    ]
   },
   "XOP": {
    "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 166.09,
+   "price": 165.98,
    "open": 166.99,
    "prevClose": 164.86,
-   "change": 1.23,
-   "changePct": 0.75,
+   "change": 1.12,
+   "changePct": 0.68,
    "dayHigh": 167.02,
    "dayLow": 165.3,
    "high52": 206.05,
    "low52": 123.16,
-   "volume": 908178,
+   "volume": 960192,
    "closes": [
     171.99,
     175.19,
@@ -9036,23 +9036,23 @@
     164.39,
     167,
     164.86,
-    166.09
+    165.98
    ]
   },
   "YANG": {
    "name": "Direxion Daily FTSE China Bear 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 36.76,
+   "price": 36.78,
    "open": 36.59,
    "prevClose": 37.77,
-   "change": -1.01,
-   "changePct": -2.67,
+   "change": -0.99,
+   "changePct": -2.62,
    "dayHigh": 36.99,
    "dayLow": 36,
    "high52": 43.8,
    "low52": 19.94,
-   "volume": 789166,
+   "volume": 861198,
    "closes": [
     38.73,
     38.73,
@@ -9076,23 +9076,23 @@
     37.94,
     38.65,
     37.77,
-    36.76
+    36.78
    ]
   },
   "YETI": {
    "name": "YETI Holdings, Inc.",
    "exchange": "NYSE",
    "type": "EQUITY",
-   "price": 31.05,
+   "price": 30.96,
    "open": 31.17,
    "prevClose": 31.46,
-   "change": -0.41,
-   "changePct": -1.3,
+   "change": -0.5,
+   "changePct": -1.59,
    "dayHigh": 31.27,
    "dayLow": 30.81,
    "high52": 53.99,
    "low52": 30.81,
-   "volume": 703864,
+   "volume": 757472,
    "closes": [
     37.47,
     36.91,
@@ -9116,23 +9116,23 @@
     32.59,
     32.38,
     31.46,
-    31.05
+    30.96
    ]
   },
   "YINN": {
    "name": "Direxion Daily FTSE China Bull 3X Shares",
    "exchange": "NYSE ARCA",
    "type": "ETF",
-   "price": 20.1,
+   "price": 20.09,
    "open": 20.22,
    "prevClose": 19.56,
-   "change": 0.54,
-   "changePct": 2.76,
+   "change": 0.53,
+   "changePct": 2.71,
    "dayHigh": 20.49,
    "dayLow": 19.97,
    "high52": 51.78,
    "low52": 17.2,
-   "volume": 1010345,
+   "volume": 1122230,
    "closes": [
     19.53,
     19.53,
@@ -9156,23 +9156,23 @@
     19.7,
     19.11,
     19.56,
-    20.1
+    20.09
    ]
   },
   "ZM": {
    "name": "Zoom Communications, Inc.",
    "exchange": "NASDAQ",
    "type": "EQUITY",
-   "price": 88.05,
+   "price": 87.97,
    "open": 87.85,
    "prevClose": 88.18,
-   "change": -0.13,
-   "changePct": -0.15,
+   "change": -0.21,
+   "changePct": -0.24,
    "dayHigh": 88.24,
    "dayLow": 86.95,
    "high52": 114.74,
    "low52": 70.7,
-   "volume": 733424,
+   "volume": 783733,
    "closes": [
     87.99,
     90.52,
@@ -9196,18 +9196,18 @@
     88.16,
     88.12,
     88.18,
-    88.05
+    87.97
    ]
   }
  },
  "indices": {
   "sp-500": {
    "symbol": "^GSPC",
-   "price": 7262.78,
+   "price": 7247.43,
    "open": 7314.37,
    "prevClose": 7331.44,
-   "change": -68.66,
-   "changePct": -0.94,
+   "change": -84.01,
+   "changePct": -1.15,
    "dayHigh": 7322.6,
    "dayLow": 7217.92,
    "high52": 7844.52,
@@ -9215,11 +9215,11 @@
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "price": 24480.43,
+   "price": 24417.44,
    "open": 24691.88,
    "prevClose": 24729.82,
-   "change": -249.39,
-   "changePct": -1.01,
+   "change": -312.38,
+   "changePct": -1.26,
    "dayHigh": 24704.32,
    "dayLow": 24283.2,
    "high52": 27722.75,
@@ -9227,11 +9227,11 @@
   },
   "dow-jones": {
    "symbol": "^DJI",
-   "price": 49502.56,
+   "price": 49429.88,
    "open": 49843.87,
    "prevClose": 49962.51,
-   "change": -459.95,
-   "changePct": -0.92,
+   "change": -532.63,
+   "changePct": -1.07,
    "dayHigh": 49843.87,
    "dayLow": 49236.86,
    "high52": 54744.33,
